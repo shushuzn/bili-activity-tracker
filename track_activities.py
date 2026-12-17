@@ -25,6 +25,8 @@ class Activity:
     eligibility: str
     priority: int
     notes: str
+    reward_summary: str = ""
+    reward_verified_at: str = ""
 
     @property
     def days_left(self) -> int:
@@ -61,6 +63,8 @@ def load_activities() -> list[Activity]:
                     eligibility=row.get("eligibility", "").strip(),
                     priority=int(row.get("priority", "3") or "3"),
                     notes=row.get("notes", "").strip(),
+                    reward_summary=row.get("reward_summary", "").strip(),
+                    reward_verified_at=row.get("reward_verified_at", "").strip(),
                 )
             )
     return activities
@@ -74,6 +78,7 @@ def format_row(activity: Activity) -> str:
         f"        条件：{activity.eligibility}\n"
         f"        链接：{activity.url}\n"
         f"        备注：{activity.notes}"
+        + (f"\n        已核对奖励（{activity.reward_verified_at}）：{activity.reward_summary}" if activity.reward_summary and activity.reward_verified_at else "")
     )
 
 

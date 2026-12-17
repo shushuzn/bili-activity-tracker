@@ -6,7 +6,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Q7Rl7b8YPfmvGawe.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 英雄联盟 / 皮肤设计"
+    "notes": "官方有奖活动标签：综合 / 英雄联盟 / 皮肤设计",
+    "reward_type": "cash",
+    "reward_summary": "原创手绘奖瓜分 12400 元；AI 创意奖瓜分 6500 元。",
+    "reward_verified_at": "2026-12-17"
   },
   {
     "name": "我的魔法觉醒时刻",
@@ -15,7 +18,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Zo2HhU4G88mkfHyN.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：影视 / 综合 / 魔法秘境"
+    "notes": "官方有奖活动标签：影视 / 综合 / 魔法秘境",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "闪耀优俊少女创作者激励计划第八期",
@@ -24,7 +30,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Va3agZ3itPMeTls1.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 赛马娘"
+    "notes": "官方有奖活动标签：游戏 / 赛马娘",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "宽适人生",
@@ -33,7 +42,10 @@
     "url": "https://www.bilibili.com/blackboard/era/7BSzEfJjvNqYdsne.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：腾势N8"
+    "notes": "官方有奖活动标签：腾势N8",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "雀魂时间到",
@@ -42,7 +54,10 @@
     "url": "https://www.bilibili.com/blackboard/era/VGPTTuLQluznQCnO.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 雀魂 / 激励计划"
+    "notes": "官方有奖活动标签：游戏 / 雀魂 / 激励计划",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026年工房人气画师认证",
@@ -51,7 +66,10 @@
     "url": "https://www.bilibili.com/blackboard/era/cIM2sXjMO0KTEENu.html",
     "eligibility": "按官方活动页完成画师认证报名，要求以页面为准",
     "priority": "3",
-    "notes": "工房人气画师小闪电认证报名开启啦~"
+    "notes": "工房人气画师小闪电认证报名开启啦~",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI脑洞创作大赛",
@@ -60,7 +78,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wgWAgVgnLc5po0Yi.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：小剧场 / AI剧场"
+    "notes": "官方有奖活动标签：小剧场 / AI剧场",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "收藏集推荐官",
@@ -69,7 +90,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ofprOJc9gjkooUUh.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：番剧 / 有奖征稿 / 带货激励"
+    "notes": "官方有奖活动标签：番剧 / 有奖征稿 / 带货激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI月月抢位赛",
@@ -78,7 +102,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Vx4X5XWxWTSuEugf.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "凡人岁末同乐大会节目征集",
@@ -87,7 +114,10 @@
     "url": "https://www.bilibili.com/blackboard/era/9Y6LubLDMKt9IN8m.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 国创 / 动画 / 影视"
+    "notes": "官方有奖活动标签：综合 / 国创 / 动画 / 影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "鬼畜星探企划第二十八期",
@@ -96,7 +126,10 @@
     "url": "https://www.bilibili.com/blackboard/era/QrsiJmBJR2FIdGFe.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：鬼畜"
+    "notes": "官方有奖活动标签：鬼畜",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "鸣潮3.8版本创作激励计划",
@@ -105,7 +138,10 @@
     "url": "https://www.bilibili.com/blackboard/era/GkqHMdS1BVYCWs8W.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 奖金 / 星声"
+    "notes": "官方有奖活动标签：游戏 / 奖金 / 星声",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "崩坏星穹铁道4.7创作者激励计划",
@@ -114,7 +150,10 @@
     "url": "https://www.bilibili.com/blackboard/era/uvCvNIOBi00eDdXl.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "阴阳师枷岛之章·命局无归创作激励活动",
@@ -123,7 +162,10 @@
     "url": "https://www.bilibili.com/blackboard/era/MSGH9iZkbdDyTLI1.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 阴阳师"
+    "notes": "官方有奖活动标签：游戏 / 阴阳师",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "逆水寒表里世界创作激励",
@@ -132,7 +174,10 @@
     "url": "https://www.bilibili.com/blackboard/era/eUHRfIbFcJ1vLWJT.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 逆水寒"
+    "notes": "官方有奖活动标签：游戏 / 逆水寒",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "明日方舟双狼Bonly同人会",
@@ -141,7 +186,10 @@
     "url": "https://www.bilibili.com/blackboard/era/bDX9JMoTTz0OX8hE.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 双狼 / 明日方舟 / Bonly"
+    "notes": "官方有奖活动标签：综合 / 双狼 / 明日方舟 / Bonly",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "联通魔方 智能通信自助餐",
@@ -150,7 +198,10 @@
     "url": "https://www.bilibili.com/blackboard/era/vClkp31OSoHc8b8Q.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：联通魔方"
+    "notes": "官方有奖活动标签：联通魔方",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "球3预告共创计划",
@@ -159,7 +210,10 @@
     "url": "https://www.bilibili.com/blackboard/era/45cT81UTJnHFqqlI.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "神仙剪刀手13.0",
@@ -168,7 +222,10 @@
     "url": "https://www.bilibili.com/opus/1261216197338202148",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：影视 / 影视剪辑 / 混剪 / 周周瓜分"
+    "notes": "官方有奖活动标签：影视 / 影视剪辑 / 混剪 / 周周瓜分",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "联名2AIMV大赛",
@@ -177,7 +234,10 @@
     "url": "https://www.bilibili.com/blackboard/era/K8CIXZ1CrhPDMrQa.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：音乐 / AI音乐 / AIGC / MV"
+    "notes": "官方有奖活动标签：音乐 / AI音乐 / AIGC / MV",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026影视未来星企划3.0",
@@ -186,7 +246,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Kfslqs9oZE6S2Lvv.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：影视新星 / 电影 / 电视剧 / 创意脑洞"
+    "notes": "官方有奖活动标签：影视新星 / 电影 / 电视剧 / 创意脑洞",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "舌尖真探事务所5.0：寻鲜季",
@@ -195,7 +258,10 @@
     "url": "https://www.bilibili.com/opus/1238232633331154967",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 美食 / 探店 / 小城"
+    "notes": "官方有奖活动标签：综合 / 美食 / 探店 / 小城",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "LoveLive15周年Bonly应援活动",
@@ -204,7 +270,10 @@
     "url": "https://www.bilibili.com/blackboard/era/9GKPD8dg6S21CJnN.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / LoveLive / 应援"
+    "notes": "官方有奖活动标签：综合 / LoveLive / 应援",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "【百威】Live现场同频共振",
@@ -213,7 +282,10 @@
     "url": "https://www.bilibili.com/blackboard/era/N7LAqf93hJ3bNrL5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：音乐现场 / live现场 / 百威"
+    "notes": "官方有奖活动标签：音乐现场 / live现场 / 百威",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "洛克王国S5创作激励计划",
@@ -222,7 +294,10 @@
     "url": "https://www.bilibili.com/blackboard/era/l6vAjpLkcPmh3NyZ.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "睡个好觉",
@@ -231,7 +306,10 @@
     "url": "https://www.bilibili.com/blackboard/era/eOMVw0Mi3YFGp72G.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 睡个好觉 / 征稿 / 奖金激励"
+    "notes": "官方有奖活动标签：综合 / 睡个好觉 / 征稿 / 奖金激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026创作星引力",
@@ -240,7 +318,10 @@
     "url": "https://www.bilibili.com/blackboard/era/FJiktVPBt5XhkQ8t.html?auto_media_playback=1",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：共创投稿"
+    "notes": "官方有奖活动标签：共创投稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026十二月动画种草激励",
@@ -249,7 +330,10 @@
     "url": "https://www.bilibili.com/blackboard/era/dGM9qyXjLvRuR2Z5.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：动画 / 番剧 / 国创"
+    "notes": "官方有奖活动标签：动画 / 番剧 / 国创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026喜灰Bonly同人创作赛",
@@ -258,7 +342,10 @@
     "url": "https://www.bilibili.com/blackboard/era/p5m5QeZiRzBJHSyp.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026宝藏岗位寻找计划",
@@ -267,7 +354,10 @@
     "url": "https://www.bilibili.com/blackboard/era/RAUAWNnVncy4mBpV.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：百日招聘 / 校企合作 / 流量激励"
+    "notes": "官方有奖活动标签：百日招聘 / 校企合作 / 流量激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026英雄联盟年终盘点",
@@ -276,7 +366,10 @@
     "url": "https://www.bilibili.com/blackboard/era/WdvXzTGtcXzuGuQg.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：英雄联盟 / 年终盘点 / 海斗赛道 / 转会资讯"
+    "notes": "官方有奖活动标签：英雄联盟 / 年终盘点 / 海斗赛道 / 转会资讯",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI鬼畜渲染大赛第二期",
@@ -285,7 +378,10 @@
     "url": "https://www.bilibili.com/blackboard/era/KdM98Vcn9mIuu9Ql.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：鬼畜 / 鬼畜剧场 / AI鬼畜 / 鬼畜渲染"
+    "notes": "官方有奖活动标签：鬼畜 / 鬼畜剧场 / AI鬼畜 / 鬼畜渲染",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "Bonly魔法少女的秋日余白",
@@ -294,7 +390,10 @@
     "url": "https://www.bilibili.com/blackboard/era/NPKWRnr6MUQ5T462.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "B站2026烽火世界杯专题激励活动",
@@ -303,7 +402,10 @@
     "url": "https://www.bilibili.com/blackboard/era/dddcSAY62n40Q8Gv.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "CFM新生再见视频激励活动",
@@ -312,7 +414,10 @@
     "url": "https://www.bilibili.com/blackboard/era/J6PCCfTC3qIm9eNW.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 射击游戏 / 枪战王者"
+    "notes": "官方有奖活动标签：游戏 / 射击游戏 / 枪战王者",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "CODM7周年创作者激励计划",
@@ -321,7 +426,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wYCZ1p57U0tTdL8m.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：万元瓜分"
+    "notes": "官方有奖活动标签：万元瓜分",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "CS赛事三重奏",
@@ -330,7 +438,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wp8HEoFMlApBEbsB.html",
     "eligibility": "按官方活动页参与赛事相关活动，规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / CS2赛事 / 明星选手 / 赛事狂欢"
+    "notes": "官方有奖活动标签：游戏 / CS2赛事 / 明星选手 / 赛事狂欢",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "CS道具工坊投稿大赛",
@@ -339,7 +450,10 @@
     "url": "https://www.bilibili.com/blackboard/era/QC3n3L423fyiZdUd.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "录制CS2顶尖道具，分享到B站赢高价值外设！"
+    "notes": "录制CS2顶尖道具，分享到B站赢高价值外设！",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "FinTalk财智新声2.0",
@@ -348,7 +462,10 @@
     "url": "https://www.bilibili.com/blackboard/era/mutKn1cu4keFaK3t.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识"
+    "notes": "官方有奖活动标签：知识",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "UP动画剧场",
@@ -357,7 +474,10 @@
     "url": "https://www.bilibili.com/blackboard/era/U7b0kpxivYtd4Meh.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / up动画 / 动画剧场 / 原创动画"
+    "notes": "官方有奖活动标签：综合 / up动画 / 动画剧场 / 原创动画",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibilionly7-8月创作活动",
@@ -366,7 +486,10 @@
     "url": "https://www.bilibili.com/blackboard/era/lXswQAu5lxME4Rij.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "带上OC赢奖金"
+    "notes": "带上OC赢奖金",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibilionly同人征集计划",
@@ -375,7 +498,10 @@
     "url": "https://www.bilibili.com/blackboard/era/yS5rXnBiHvqtPgx1.html?auto_media_playback=1",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 二创"
+    "notes": "官方有奖活动标签：综合 / 二创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili直拍星计划",
@@ -384,7 +510,10 @@
     "url": "https://www.bilibili.com/blackboard/era/E3yvygVT1KmGyEiG.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：音乐 / 4K / 直拍 / 饭拍"
+    "notes": "官方有奖活动标签：音乐 / 4K / 直拍 / 饭拍",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili翻唱征集计划2.0",
@@ -393,7 +522,10 @@
     "url": "https://www.bilibili.com/blackboard/era/z5ZKWY79RjzPDZXs.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：音乐 / 填词 / 翻唱 / 二次元"
+    "notes": "官方有奖活动标签：音乐 / 填词 / 翻唱 / 二次元",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "vibe知识上新啦",
@@ -402,7 +534,10 @@
     "url": "https://www.bilibili.com/blackboard/era/8WnEzRx4oprhYzYk.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 大额奖金 / 流量激励"
+    "notes": "官方有奖活动标签：知识 / 大额奖金 / 流量激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "万物皆可商业3.0",
@@ -411,7 +546,10 @@
     "url": "https://www.bilibili.com/blackboard/era/INMtPxo2lqNpQwz6.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识"
+    "notes": "官方有奖活动标签：知识",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三角洲行动11月激励计划",
@@ -420,7 +558,10 @@
     "url": "https://www.bilibili.com/blackboard/era/dddcSAY62n40Q8Gv.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合"
+    "notes": "官方有奖活动标签：综合",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "上B站玩HYROX",
@@ -429,7 +570,10 @@
     "url": "https://www.bilibili.com/blackboard/era/chFSGRypxUtDHcm0.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "上B站看赛车6.0",
@@ -438,7 +582,10 @@
     "url": "https://www.bilibili.com/blackboard/era/uokrboHKULireSsK.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 赛车 / 赛事"
+    "notes": "官方有奖活动标签：综合 / 赛车 / 赛事",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "世界正在开麦",
@@ -447,7 +594,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Z7kjorZTtA4a7rFa.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 视频播客 / 外语播客 / 全球播客"
+    "notes": "官方有奖活动标签：综合 / 视频播客 / 外语播客 / 全球播客",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "伍六七官方二创大赛",
@@ -456,7 +606,10 @@
     "url": "https://www.bilibili.com/blackboard/era/fGLymut8tHZESU47.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 动画 / 国创 / 有奖征稿"
+    "notes": "官方有奖活动标签：综合 / 动画 / 国创 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "动画-12月动画种草激励（种草30.0）",
@@ -465,7 +618,10 @@
     "url": "https://www.bilibili.com/blackboard/era/1kO2OlzPApGa4hXG.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "投稿安利动画，解锁现金好礼！"
+    "notes": "投稿安利动画，解锁现金好礼！",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "哔哩哔哩UP主大动作",
@@ -474,7 +630,10 @@
     "url": "https://www.bilibili.com/blackboard/era/UCCImQgHcNvChz8z.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：投稿"
+    "notes": "官方有奖活动标签：投稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "好好吃饭——UP主下饭小综艺",
@@ -483,7 +642,10 @@
     "url": "https://www.bilibili.com/toy/xiaofanjuchang/index.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：小剧场 / UP主综艺 / UP小综艺 / 下饭"
+    "notes": "官方有奖活动标签：小剧场 / UP主综艺 / UP小综艺 / 下饭",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "学习副本通关计划",
@@ -492,7 +654,10 @@
     "url": "https://www.bilibili.com/blackboard/era/IVEiFFv5UqhMDmCu.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：校园学习 / 流量扶持 / 万元奖池"
+    "notes": "官方有奖活动标签：校园学习 / 流量扶持 / 万元奖池",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "寻找好拍档 3.0",
@@ -501,7 +666,10 @@
     "url": "https://www.bilibili.com/blackboard/era/MW6rSQ2DfpYAf7pX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：寻找好拍"
+    "notes": "官方有奖活动标签：寻找好拍",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "料理研究所2.0",
@@ -510,7 +678,10 @@
     "url": "https://www.bilibili.com/opus/1253743937739292688",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 美食 / 美食制作"
+    "notes": "官方有奖活动标签：综合 / 美食 / 美食制作",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "星际战甲创作者激励计划1",
@@ -519,7 +690,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ayXpM7XFxZ5qrRjF.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "是莲花，也是生活",
@@ -528,7 +702,10 @@
     "url": "https://www.bilibili.com/blackboard/era/klijSwL43GEnhRo8.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：汽车"
+    "notes": "官方有奖活动标签：汽车",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "暗区突围12月隆冬欢聚视频激励活动",
@@ -537,7 +714,10 @@
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=DXe98jIbDKfe2VUB8kc7Lw&actId=4075483",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "暗区端游12月创作者激励计划",
@@ -546,7 +726,10 @@
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=QI9frkAWdz8zuG52_5_NGQ&actId=4075505",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "植物大战僵尸2新版本激励计划",
@@ -555,7 +738,10 @@
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=8idAIYvDdTFQsJXNZBa2dA&actId=4072735",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "法律人专属加油站4.0",
@@ -564,7 +750,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ZseqY6vnub88R5F5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 法律 / 普法 / 律师"
+    "notes": "官方有奖活动标签：知识 / 法律 / 普法 / 律师",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "流萤Bonly萤火企划",
@@ -573,7 +762,10 @@
     "url": "https://www.bilibili.com/blackboard/era/v6WtThFAXVYVxh5k.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 流萤 / 同人"
+    "notes": "官方有奖活动标签：综合 / 流萤 / 同人",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "火影忍者手游十一周年",
@@ -582,7 +774,10 @@
     "url": "https://www.bilibili.com/blackboard/era/DGB0KLFiQ268WCTU.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 火影忍者 / 40万奖金 / 定制替身"
+    "notes": "官方有奖活动标签：游戏 / 火影忍者 / 40万奖金 / 定制替身",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "物华弥新创作者激励计划",
@@ -591,7 +786,10 @@
     "url": "https://www.bilibili.com/blackboard/era/nBMAZ66ahuaxj7mK.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "玩偶之家",
@@ -600,7 +798,10 @@
     "url": "https://www.bilibili.com/blackboard/era/sTiQyBEPJqgXaJMl.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 流量扶持 / 手工 / 生活兴趣"
+    "notes": "官方有奖活动标签：综合 / 流量扶持 / 手工 / 生活兴趣",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "瓦次元年末企划",
@@ -609,7 +810,10 @@
     "url": "https://www.bilibili.com/blackboard/era/SRGtpLG83UXMM6At.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 无畏契约 / 投稿应援 / 专属装扮"
+    "notes": "官方有奖活动标签：游戏 / 无畏契约 / 投稿应援 / 专属装扮",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "社会切片计划4.0",
@@ -618,7 +822,10 @@
     "url": "https://www.bilibili.com/blackboard/era/A6Nuf5ndWVBmTl6m.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 纪实 / 实拍 / 实地调查"
+    "notes": "官方有奖活动标签：知识 / 纪实 / 实拍 / 实地调查",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "第八届寻光计划小宇宙奖",
@@ -627,7 +834,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wa56glhYw86zKrSr.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "总奖金百万！原创动画短片大赛征稿中"
+    "notes": "总奖金百万！原创动画短片大赛征稿中",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "结伴同游 向新而行",
@@ -636,7 +846,10 @@
     "url": "https://www.bilibili.com/blackboard/era/5Xml4s1zn3mQdo8r.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：资讯"
+    "notes": "官方有奖活动标签：资讯",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "艺术灵感补完计划3.0",
@@ -645,7 +858,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wYoNqYCt0wdRo49F.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识"
+    "notes": "官方有奖活动标签：知识",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "蛋仔派对12月创作激励计划",
@@ -654,7 +870,10 @@
     "url": "https://www.bilibili.com/blackboard/era/A8zasnySnhJANJrb.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "请回答这个时代9.0",
@@ -663,7 +882,10 @@
     "url": "https://www.bilibili.com/blackboard/era/v1TG8FjAL3GTdZrN.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 社科 / 时政 / 社会"
+    "notes": "官方有奖活动标签：知识 / 社科 / 时政 / 社会",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "资讯直通车17.0",
@@ -672,7 +894,10 @@
     "url": "https://www.bilibili.com/blackboard/era/cWV3DFXRb2kgkPrV.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：资讯 / 时政资讯 / 海外资讯 / 社会资讯"
+    "notes": "官方有奖活动标签：资讯 / 时政资讯 / 海外资讯 / 社会资讯",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "超人气同学大赛",
@@ -681,7 +906,10 @@
     "url": "https://www.bilibili.com/blackboard/era/iebTFbpfmutGHV13.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：综合 / vlog / 小剧场 / 学生UP主"
+    "notes": "官方有奖活动标签：综合 / vlog / 小剧场 / 学生UP主",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "青年用「财」图鉴10.0",
@@ -690,7 +918,10 @@
     "url": "https://www.bilibili.com/blackboard/era/m6yGa35KIpwhE0u9.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 商业 / 财经 / 经济"
+    "notes": "官方有奖活动标签：知识 / 商业 / 财经 / 经济",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "魔兽世界：无限正式上线激励计划",
@@ -699,7 +930,10 @@
     "url": "https://www.bilibili.com/blackboard/era/68sBKsnuL7ThnHmu.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "官方有奖活动标签：魔兽 / 魔兽世界 / 游戏"
+    "notes": "官方有奖活动标签：魔兽 / 魔兽世界 / 游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "鸣潮3.7版本创作激励计划",
@@ -708,7 +942,10 @@
     "url": "https://www.bilibili.com/blackboard/era/a3vbnLHDUamQSSFr.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "3",
-    "notes": "投稿直播瓜分奖金和星声"
+    "notes": "投稿直播瓜分奖金和星声",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "GT7中的U9X，现实到底有多强",
@@ -717,7 +954,10 @@
     "url": "https://m.bilibili.com/topic-detail?topic_id=1352449",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：仰望 / U9X / GT7"
+    "notes": "官方有奖活动标签：仰望 / U9X / GT7",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "Smoggy入驻B站创作激励",
@@ -726,7 +966,10 @@
     "url": "https://www.bilibili.com/opus/1269406468038197255",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 万元激励 / VCT"
+    "notes": "官方有奖活动标签：游戏 / 万元激励 / VCT",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "万物皆可思辨",
@@ -735,7 +978,10 @@
     "url": "https://www.bilibili.com/blackboard/era/6LONQ6iNFTotKtQl.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 知识 / 辩论 / 思辨"
+    "notes": "官方有奖活动标签：综合 / 知识 / 辩论 / 思辨",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "无畏契约赛事激励企划18.0",
@@ -744,7 +990,10 @@
     "url": "https://www.bilibili.com/blackboard/era/O0fCLgIHitLyQAIg.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "时代透视局",
@@ -753,7 +1002,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ye46d8ulZPVy3brJ.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 热点 / 深度 / 时事"
+    "notes": "官方有奖活动标签：知识 / 热点 / 深度 / 时事",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "星遇企划1.0",
@@ -762,7 +1014,10 @@
     "url": "https://www.bilibili.com/blackboard/era/aj9WzWksESCarFXm.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：娱乐 / 线下福利"
+    "notes": "官方有奖活动标签：娱乐 / 线下福利",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI人生重开剧场",
@@ -771,7 +1026,10 @@
     "url": "https://www.bilibili.com/blackboard/era/S31nDTige3yZSIWE.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "山海奇旅兜风测试创作激励",
@@ -780,7 +1038,10 @@
     "url": "https://www.bilibili.com/blackboard/era/pluZE0YmeSWHiRPk.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "山海奇旅兜风测试激励计划",
@@ -789,7 +1050,10 @@
     "url": "https://www.bilibili.com/blackboard/era/7Sa8fS4SPqbDx2QU.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "战双帕弥什创作激励计划-愿你生于明日",
@@ -798,7 +1062,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ZScmVu5kEDO0bf9M.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 激励计划"
+    "notes": "官方有奖活动标签：游戏 / 激励计划",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "永劫无间赛事激励12.0第二期",
@@ -807,7 +1074,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Tpq9QrK3WjunKJ0W.html?auto_media_playback=1",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 永劫无间 / NBPL"
+    "notes": "官方有奖活动标签：游戏 / 永劫无间 / NBPL",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "饥困荒野公测创作者激励活动",
@@ -816,7 +1086,10 @@
     "url": "https://www.bilibili.com/blackboard/era/JTftFUkFJ6LXtpha.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "大亮平超好屏",
@@ -825,7 +1098,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ltr0hOeaYSAIHN5x.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 科学科普 / 有奖征稿"
+    "notes": "官方有奖活动标签：知识 / 科学科普 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "明日方舟UP主应援计划 – 星星不愿入睡",
@@ -834,7 +1110,10 @@
     "url": "https://www.bilibili.com/blackboard/era/JH2hs0JljqGKKFr3.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "蓝色星原星跃始动UP主激励计划",
@@ -843,7 +1122,10 @@
     "url": "https://www.bilibili.com/blackboard/era/aoXuL5f3fDWnfVQf.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "仰望U9X即将登入GT7",
@@ -852,7 +1134,10 @@
     "url": "https://www.bilibili.com/blackboard/era/SsvRrmu4lZonwGdT.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：仰望 / U9X / GT7"
+    "notes": "官方有奖活动标签：仰望 / U9X / GT7",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "户外装备测评计划",
@@ -861,7 +1146,10 @@
     "url": "https://www.bilibili.com/blackboard/era/xTuEzgZyLf0qe35A.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：户外装备"
+    "notes": "官方有奖活动标签：户外装备",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "极速之上，再破极速",
@@ -870,7 +1158,10 @@
     "url": "https://www.bilibili.com/blackboard/era/MwAjHM7sM2eWijlg.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：仰望 / U9X / GT7"
+    "notes": "官方有奖活动标签：仰望 / U9X / GT7",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "燕云十六声12月激励计划",
@@ -879,7 +1170,10 @@
     "url": "https://www.bilibili.com/blackboard/era/rDkvZkak1RCkcgO0.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 燕云 / 燕云十六 / 燕云二周"
+    "notes": "官方有奖活动标签：游戏 / 燕云 / 燕云十六 / 燕云二周",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "虚拟之声创作计划2026·第五期",
@@ -888,7 +1182,10 @@
     "url": "https://www.bilibili.com/blackboard/era/9Lcho5bWJgfq6MjT.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：音乐 / 虚拟之声"
+    "notes": "官方有奖活动标签：音乐 / 虚拟之声",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "因缘精灵补给站",
@@ -897,7 +1194,10 @@
     "url": "https://www.bilibili.com/blackboard/era/m3bSbBh17KrjONDh.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 因缘精灵 / AI / 贝壳奖励"
+    "notes": "官方有奖活动标签：综合 / 因缘精灵 / AI / 贝壳奖励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "崩坏因缘精灵幸福测试创作者激励计划",
@@ -906,7 +1206,10 @@
     "url": "https://www.bilibili.com/blackboard/era/4PCz87PivfpP6mey.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "明日方舟终末地UP主应援计划 – 穿越甚大蘑境与你相逢",
@@ -915,7 +1218,10 @@
     "url": "https://www.bilibili.com/blackboard/era/I6aXSBUjiXUDaPrF.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "遗忘之海第三赛季创作激励计划",
@@ -924,7 +1230,10 @@
     "url": "https://www.bilibili.com/blackboard/era/vNgkp6LDuugmdN7i.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 遗忘之海"
+    "notes": "官方有奖活动标签：游戏 / 遗忘之海",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "《光·遇》宴会节创作激励",
@@ -933,7 +1242,10 @@
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=MW8m5qAZBq0f2Ftik0rQpA&actId=4077042",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "哔哩天下重塑宇宙",
@@ -942,7 +1254,10 @@
     "url": "https://www.bilibili.com/blackboard/era/yR0Z0EB9WuekFNIX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "电影流浪地球3",
@@ -951,7 +1266,10 @@
     "url": "https://www.bilibili.com/blackboard/era/45cT81UTJnHFqqlI.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视 / 流浪地球 / 投稿有奖"
+    "notes": "官方有奖活动标签：影视 / 流浪地球 / 投稿有奖",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "空调掀桌子大会",
@@ -960,7 +1278,10 @@
     "url": "https://www.bilibili.com/blackboard/era/1TSX7zqqkJSK1Zrk.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：空调"
+    "notes": "官方有奖活动标签：空调",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "第五人格S46分歧点创作者激励活动",
@@ -969,7 +1290,10 @@
     "url": "https://www.bilibili.com/blackboard/era/TxHsNeqAmdJQSzm7.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "第五人格S46创作者激励活动",
@@ -978,7 +1302,10 @@
     "url": "https://www.bilibili.com/blackboard/era/rg2NKzQ4Ot7huUaq.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "超自然行动组激励计划12.0",
@@ -987,7 +1314,10 @@
     "url": "https://www.bilibili.com/blackboard/era/01PHHM002Rg2HhWy.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 超自然 / 超自然行"
+    "notes": "官方有奖活动标签：游戏 / 超自然 / 超自然行",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026 bilibili公考季",
@@ -996,7 +1326,10 @@
     "url": "https://www.bilibili.com/blackboard/era/4u3QvtcA9ZtEVbJp.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：公考 / 国考 / 国考备考 / 上岸"
+    "notes": "官方有奖活动标签：公考 / 国考 / 国考备考 / 上岸",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "27届 | bilibili考研季 有奖征稿",
@@ -1005,7 +1338,10 @@
     "url": "https://www.bilibili.com/blackboard/era/seb2c73Odf90bzIK.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 考研 / 现金激励 / 流量扶持"
+    "notes": "官方有奖活动标签：知识 / 考研 / 现金激励 / 流量扶持",
+    "reward_type": "cash",
+    "reward_summary": "爆款高播奖瓜分 2000 元；潜力无限奖瓜分 2000 元。",
+    "reward_verified_at": "2026-12-17"
   },
   {
     "name": "vlog生活B面-生活不小野心不大",
@@ -1014,7 +1350,10 @@
     "url": "https://www.bilibili.com/blackboard/era/shenghuoxiaoyexin.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / vlog / 日常 / 生活记录"
+    "notes": "官方有奖活动标签：综合 / vlog / 日常 / 生活记录",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "万物研究所·冬日求知季",
@@ -1023,7 +1362,10 @@
     "url": "https://www.bilibili.com/blackboard/era/wwyjswinter26.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 科学科普 / 有奖征稿"
+    "notes": "官方有奖活动标签：知识 / 科学科普 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "逆战未来S4第二期创作者激励计划",
@@ -1032,7 +1374,10 @@
     "url": "https://www.bilibili.com/blackboard/era/MvRSgSuiWG1WGhjk.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：万元瓜分 / 联动二创"
+    "notes": "官方有奖活动标签：万元瓜分 / 联动二创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026年度动画巡礼",
@@ -1041,7 +1386,10 @@
     "url": "https://www.bilibili.com/blackboard/era/2026AnimeAnnualH5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：动画 / 年度盘点 / 综合"
+    "notes": "官方有奖活动标签：动画 / 年度盘点 / 综合",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "二重螺旋汽笛为谁而鸣创作激励计划",
@@ -1050,7 +1398,10 @@
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=qwDFf2sJ4Z46zndlIUHXHw&actId=4075409",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "直播区切片大赛5.0",
@@ -1059,7 +1410,10 @@
     "url": "https://www.bilibili.com/blackboard/era/HkCL2f4ObRY6lCQn.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 主播 / 切片 / 二次元"
+    "notes": "官方有奖活动标签：综合 / 主播 / 切片 / 二次元",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "镇魂街王者归来公测激励计划",
@@ -1068,7 +1422,10 @@
     "url": "https://www.bilibili.com/blackboard/era/LiDRKFXffN8qcDAY.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "绝区零3.4版本UP主激励计划",
@@ -1077,7 +1434,10 @@
     "url": "https://www.bilibili.com/blackboard/era/f6IobYpSoC5skHYH.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "命运扳机双生测试现已开启",
@@ -1086,7 +1446,10 @@
     "url": "https://live.bilibili.com/blackboard/era/YpiVU3MQZoKmiK5V.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "命运扳机双生测试视频激励",
@@ -1095,7 +1458,10 @@
     "url": "https://www.bilibili.com/blackboard/era/cTB1mSMn0m0GcETm.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：命运扳机 / 二次元 / 游戏"
+    "notes": "官方有奖活动标签：命运扳机 / 二次元 / 游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "无限大做你想做，玩个大的 创作者激励计划",
@@ -1104,7 +1470,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ZJq6I9sQiiy290IQ.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "推理多重宇宙",
@@ -1113,7 +1482,10 @@
     "url": "https://www.bilibili.com/blackboard/era/6UMbbIPwBM97HdKq.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 推理"
+    "notes": "官方有奖活动标签：知识 / 推理",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "新年晚会哔看企划-跨年篇",
@@ -1122,7 +1494,10 @@
     "url": "https://www.bilibili.com/blackboard/era/P3FfuLNdVMVtfX97.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 跨年"
+    "notes": "官方有奖活动标签：综合 / 跨年",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "王者荣耀12月UP主激励计划",
@@ -1131,7 +1506,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ibbKKvQZlcY4Q8AY.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 王者荣耀 / 10万奖金"
+    "notes": "官方有奖活动标签：游戏 / 王者荣耀 / 10万奖金",
+    "reward_type": "cash",
+    "reward_summary": "多档瓜分奖：按累计投稿天数、累计播放量及单稿播放量分档，单档奖池 10000–15000 元；部分档位要求起始粉丝量不超过 10 万。",
+    "reward_verified_at": "2026-12-17"
   },
   {
     "name": "王者荣耀12月UP激励计划-科研",
@@ -1140,7 +1518,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Ww4g3okgUVOgoZ7h.html",
     "eligibility": "首次公开原创视频；≥15秒；选择 #我在王者搞科研 话题并加【王者荣耀】标签",
     "priority": "2",
-    "notes": "定向创作赛道；评选最低播放量需达标1万；数据统计至2027-01-15 23:59"
+    "notes": "定向创作赛道；评选最低播放量需达标1万；数据统计至2027-01-15 23:59",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "第五人格2026IVL秋季赛",
@@ -1149,7 +1530,10 @@
     "url": "https://www.bilibili.com/blackboard/era/yz3LeB8L6bOIBENu.html",
     "eligibility": "按官方活动页参与赛事相关活动，规则以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "第五人格赛事高光秀第二十期",
@@ -1158,7 +1542,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Wafg8IaLi1VzVzQ8.html",
     "eligibility": "按官方活动页参与赛事相关活动，规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：IVL"
+    "notes": "官方有奖活动标签：IVL",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "王者荣耀世界S2创作激励",
@@ -1167,7 +1554,10 @@
     "url": "https://www.bilibili.com/blackboard/era/zcEN68HFswKIT7y6.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "UP！小剧场 金电视奖",
@@ -1176,7 +1566,10 @@
     "url": "https://www.bilibili.com/blackboard/era/jk5Dmf0Bof45tOCe.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：小剧场 / 金电视奖"
+    "notes": "官方有奖活动标签：小剧场 / 金电视奖",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "一个人开麦3.0——视频播客特别企划",
@@ -1185,7 +1578,10 @@
     "url": "https://www.bilibili.com/blackboard/era/oNOiG7kj0Ka5iJFT.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 单口播客 / 新人招募"
+    "notes": "官方有奖活动标签：综合 / 单口播客 / 新人招募",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI整活放映厅",
@@ -1194,7 +1590,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ECOfPdPhByZ4QE9O.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 影视"
+    "notes": "官方有奖活动标签：综合 / 影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "复联5叨叨小会",
@@ -1203,7 +1602,10 @@
     "url": "https://www.bilibili.com/opus/1279036682359799808?spm_id_from=333.1387.0.0",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 投稿有奖 / 复联5 / 漫威"
+    "notes": "官方有奖活动标签：综合 / 投稿有奖 / 复联5 / 漫威",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "和平精英雪战冬日创作激励活动",
@@ -1212,7 +1614,10 @@
     "url": "https://www.bilibili.com/blackboard/era/hkUyzTKZxhHAhrMP.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 创作激励 / 流量扶持 / 和平精英"
+    "notes": "官方有奖活动标签：游戏 / 创作激励 / 流量扶持 / 和平精英",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "星布谷地创想星计划-公测赛道",
@@ -1221,7 +1626,10 @@
     "url": "https://www.bilibili.com/blackboard/era/gE1fkBu3V3g8dqn8.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "「庆祝日常」时髦致辞会",
@@ -1230,7 +1638,10 @@
     "url": "https://www.bilibili.com/blackboard/era/congratsH5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：时尚美妆 / 时尚日常 / 穿搭改造 / 好物分享"
+    "notes": "官方有奖活动标签：时尚美妆 / 时尚日常 / 穿搭改造 / 好物分享",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "乡村见闻录",
@@ -1239,7 +1650,10 @@
     "url": "https://www.bilibili.com/blackboard/era/cA13i5qkt8uX5fWQ.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 三农 / 人物故事 / 乡村"
+    "notes": "官方有奖活动标签：综合 / 三农 / 人物故事 / 乡村",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "云顶之弈S19创作者激励活动",
@@ -1248,7 +1662,10 @@
     "url": "https://www.bilibili.com/blackboard/era/HUDFqkaU5cNyQhJ3.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "好好吃饭看点好的",
@@ -1257,7 +1674,10 @@
     "url": "https://www.bilibili.com/blackboard/era/vGaAuNR2UXoNumdj.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 下饭 / 电子榨菜 / 奖金"
+    "notes": "官方有奖活动标签：综合 / 下饭 / 电子榨菜 / 奖金",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "无畏契约手游激励计划",
@@ -1266,7 +1686,10 @@
     "url": "https://www.bilibili.com/blackboard/era/NZHjltWEbjdfLzY5.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "穿越火线竞决江城版本内容征稿",
@@ -1275,7 +1698,10 @@
     "url": "https://www.bilibili.com/blackboard/era/tN7A2Vg28tn681wV.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 穿越火线 / CF"
+    "notes": "官方有奖活动标签：游戏 / 穿越火线 / CF",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "重返未来1999创作者激励计划-4.2版本",
@@ -1284,7 +1710,10 @@
     "url": "https://www.bilibili.com/blackboard/era/7cbJBwgLbBToSTFq.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 重返未来 / 激励计划 / 高能团"
+    "notes": "官方有奖活动标签：游戏 / 重返未来 / 激励计划 / 高能团",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "金铲铲S19棱彩音乐盛典",
@@ -1293,7 +1722,10 @@
     "url": "https://www.bilibili.com/blackboard/era/OwC1SlRw35axebZs.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄"
+    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "金铲铲S19棱彩音乐盛典-PC端启动",
@@ -1302,7 +1734,10 @@
     "url": "https://www.bilibili.com/blackboard/era/OwC1SlRw35axebZs.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄"
+    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "金铲铲S19棱彩音乐盛典-音舞区",
@@ -1311,7 +1746,10 @@
     "url": "https://www.bilibili.com/blackboard/era/OwC1SlRw35axebZs.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄"
+    "notes": "官方有奖活动标签：游戏 / 金铲铲 / 小小英雄",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "伊莫1.2版本激励活动",
@@ -1320,7 +1758,10 @@
     "url": "https://www.bilibili.com/blackboard/era/IptGk68rGmza129o.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 伊莫 / 激励计划 / 高能团"
+    "notes": "官方有奖活动标签：游戏 / 伊莫 / 激励计划 / 高能团",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "万象棋S2创作激励",
@@ -1329,7 +1770,10 @@
     "url": "https://www.bilibili.com/blackboard/era/yVCSvy6XdeVnXFCa.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 游戏道具 / 精美周边"
+    "notes": "官方有奖活动标签：游戏 / 游戏道具 / 精美周边",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "友情观察室征稿活动",
@@ -1338,7 +1782,10 @@
     "url": "https://www.bilibili.com/blackboard/era/GMgReKBzDgFfBnIU.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 娱乐 / 心理 / 情感"
+    "notes": "官方有奖活动标签：综合 / 娱乐 / 心理 / 情感",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "影视叨叨talking大会",
@@ -1347,7 +1794,10 @@
     "url": "https://www.bilibili.com/opus/1273856612501553176?spm_id_from=333.1387.0.0",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 投稿有奖 / 影视盘点 / 影视杂谈"
+    "notes": "官方有奖活动标签：综合 / 投稿有奖 / 影视盘点 / 影视杂谈",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "《流放之路:降临》1.0正式版创作激励",
@@ -1356,7 +1806,10 @@
     "url": "https://www.bilibili.com/blackboard/era/T2nLnp9miZDBTW5J.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "大众AI智行大赛",
@@ -1365,7 +1818,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Qy6ZUkujpm5NzW1n.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 汽车 / AI"
+    "notes": "官方有奖活动标签：综合 / 汽车 / AI",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "寻找影视下饭王",
@@ -1374,7 +1830,10 @@
     "url": "https://www.bilibili.com/opus/1273859112146305026?spm_id_from=333.1387.0.0",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视 / 影视解读 / 影视解说 / 影视陪看"
+    "notes": "官方有奖活动标签：影视 / 影视解读 / 影视解说 / 影视陪看",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "弧光猎人同频测试激励计划",
@@ -1383,7 +1842,10 @@
     "url": "https://www.bilibili.com/blackboard/era/GzYESG89ltD0rvj2.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 弧光猎人 / 激励计划"
+    "notes": "官方有奖活动标签：游戏 / 弧光猎人 / 激励计划",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "无限暖暖创作激励活动",
@@ -1392,7 +1854,10 @@
     "url": "https://www.bilibili.com/blackboard/era/U1r2NYHhPK9NN2PO.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "无限暖暖创作者激励计划",
@@ -1401,7 +1866,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Wnj3j6TGWKKs6bDD.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "白银之城公测创作激励计划",
@@ -1410,7 +1878,10 @@
     "url": "https://www.bilibili.com/blackboard/era/TGjiYcA2yBwTfQM2.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "投稿&开播双赛道，瓜分豪华奖金！"
+    "notes": "投稿&开播双赛道，瓜分豪华奖金！",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "白银之城公测创作者激励计划",
@@ -1419,7 +1890,10 @@
     "url": "https://www.bilibili.com/blackboard/era/1Ry29aGeArfn0Etn.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 豪华奖金"
+    "notes": "官方有奖活动标签：游戏 / 豪华奖金",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "原神7.3UP主激励计划",
@@ -1428,7 +1902,10 @@
     "url": "https://www.bilibili.com/blackboard/era/qnEiKrBVjefS0MVR.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 原神 / 原神UP主"
+    "notes": "官方有奖活动标签：游戏 / 原神 / 原神UP主",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "原神7.3版本动画二创稿件征集",
@@ -1437,7 +1914,10 @@
     "url": "https://www.bilibili.com/blackboard/era/b0qGMc26FSP9eOAb.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：动画 / 原神二创"
+    "notes": "官方有奖活动标签：动画 / 原神二创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "少女前线2：追放三周年创作者激励计划",
@@ -1446,7 +1926,10 @@
     "url": "https://www.bilibili.com/blackboard/era/NHva8iF0fj9xXTDq.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 三周年"
+    "notes": "官方有奖活动标签：游戏 / 三周年",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "异人之下游戏UP主激励计划",
@@ -1455,7 +1938,10 @@
     "url": "https://www.bilibili.com/blackboard/era/A0FSMCW7tB9tO3qs.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏 / 百万奖金 / 游戏道具 / Pocket4"
+    "notes": "官方有奖活动标签：游戏 / 百万奖金 / 游戏道具 / Pocket4",
+    "reward_type": "cash",
+    "reward_summary": "按单稿播放量分档瓜分：1 万播放对应 1 万元奖池，10 万 / 30 万播放对应 2 万元奖池，50 万播放对应 3 万元奖池。",
+    "reward_verified_at": "2026-12-17"
   },
   {
     "name": "异环1.6版本创作激励计划",
@@ -1464,7 +1950,10 @@
     "url": "https://www.bilibili.com/blackboard/era/RZZV4ixDQdtbPTBe.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：游戏"
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026珠海航展",
@@ -1473,7 +1962,10 @@
     "url": "https://live.bilibili.com/blackboard/era/Auxxua16jNmBLa9w.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026金知奖",
@@ -1482,7 +1974,10 @@
     "url": "https://www.bilibili.com/blackboard/era/dFR7NKoSrFcIxHIa.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 金知奖 / 有奖征稿"
+    "notes": "官方有奖活动标签：知识 / 金知奖 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026音乐年度盘点",
@@ -1491,7 +1986,10 @@
     "url": "https://www.bilibili.com/blackboard/era/KX2sxaHohoeJUBO5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 音乐 / 年终盘点 / 年终总结"
+    "notes": "官方有奖活动标签：综合 / 音乐 / 年终盘点 / 年终总结",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2233冬日曲翻唱翻奏征稿",
@@ -1500,7 +1998,10 @@
     "url": "https://www.bilibili.com/blackboard/era/2233wakeup.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 翻唱翻奏 / 奖金激励"
+    "notes": "官方有奖活动标签：综合 / 翻唱翻奏 / 奖金激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI全民制作人四期",
@@ -1509,7 +2010,10 @@
     "url": "https://www.bilibili.com/blackboard/era/pUBwW7P9WmxFApUV.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "B站AI影视片场",
@@ -1518,7 +2022,10 @@
     "url": "https://www.bilibili.com/blackboard/era/A31U95J6Xc9zqWGw.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：影视"
+    "notes": "官方有奖活动标签：影视",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "Vsinger创作激励计划2026冬日之声",
@@ -1527,7 +2034,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ZBTSKHPALI5VK1vR.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：音乐 / 有奖征稿"
+    "notes": "官方有奖活动标签：音乐 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili 未来天空大会",
@@ -1536,7 +2046,10 @@
     "url": "https://www.bilibili.com/blackboard/era/3jNYzRcfz5ybz3SW.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：科技数码 / 珠海航展 / 2026珠海 / bilibili"
+    "notes": "官方有奖活动标签：科技数码 / 珠海航展 / 2026珠海 / bilibili",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "「薄肌」俱乐部",
@@ -1545,7 +2058,10 @@
     "url": "https://www.bilibili.com/blackboard/era/BqJDqcJ7DyUBZhAj.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "一起来看LIVE跨年季",
@@ -1554,7 +2070,10 @@
     "url": "https://www.bilibili.com/blackboard/era/84be5tgLoaVbsI74.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：音乐 / 音乐现场 / 跨年 / 晚会"
+    "notes": "官方有奖活动标签：音乐 / 音乐现场 / 跨年 / 晚会",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "住在B站的人2.0：年度兴趣大赏",
@@ -1563,7 +2082,10 @@
     "url": "https://www.bilibili.com/blackboard/era/40JJTjgO6y5mnVMQ.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 手工 / 生活兴趣 / 流量扶持"
+    "notes": "官方有奖活动标签：综合 / 手工 / 生活兴趣 / 流量扶持",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "千问大小姐驾到",
@@ -1572,7 +2094,10 @@
     "url": "https://www.bilibili.com/blackboard/era/UQ1Pc85RoAwTNK4L.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：千问 / 二创征稿 / 瓜分奖池"
+    "notes": "官方有奖活动标签：千问 / 二创征稿 / 瓜分奖池",
+    "reward_type": "cash",
+    "reward_summary": "单稿播放量达 2000 瓜分 1000 元；单稿弹幕量达 500 瓜分 800 元；连续投稿 5 天瓜分 500 元。",
+    "reward_verified_at": "2026-12-17"
   },
   {
     "name": "年度好音乐现场大赏",
@@ -1581,7 +2106,10 @@
     "url": "https://www.bilibili.com/blackboard/activity-CIqbHnl2OI.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "好的音乐现场尽在【年度好音乐现场大赏】"
+    "notes": "好的音乐现场尽在【年度好音乐现场大赏】",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "理财好奇指数征稿",
@@ -1590,7 +2118,10 @@
     "url": "https://www.bilibili.com/blackboard/era/8j325JG1XF5OG3cV.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：综合 / 有奖征稿 / 知识"
+    "notes": "官方有奖活动标签：综合 / 有奖征稿 / 知识",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "观点2026",
@@ -1599,7 +2130,10 @@
     "url": "https://www.bilibili.com/blackboard/era/CeWWLxArpAYzuFAJ.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：知识 / 时政 / 社会 / 解读"
+    "notes": "官方有奖活动标签：知识 / 时政 / 社会 / 解读",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "闪闪发光的家庭日11.0",
@@ -1608,7 +2142,10 @@
     "url": "https://www.bilibili.com/blackboard/era/zZpvFiixovmoLgZn.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：亲子 / 萌娃整活"
+    "notes": "官方有奖活动标签：亲子 / 萌娃整活",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "魔发师请指教",
@@ -1617,7 +2154,10 @@
     "url": "https://www.bilibili.com/blackboard/era/lNsXsNevvCqKexWZ.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "2",
-    "notes": "官方有奖活动标签：时尚美妆"
+    "notes": "官方有奖活动标签：时尚美妆",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "形象参谋计划",
@@ -1626,7 +2166,10 @@
     "url": "https://www.bilibili.com/blackboard/era/2026bilibili-fashion-season2.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：时尚美妆 / 改造 / 变帅"
+    "notes": "官方有奖活动标签：时尚美妆 / 改造 / 变帅",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "瓦哩师徒杯S4创作企划",
@@ -1635,7 +2178,10 @@
     "url": "https://www.bilibili.com/blackboard/era/Xpnalu2pL69WzdMB.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：游戏 / 师徒杯 / 万元激励"
+    "notes": "官方有奖活动标签：游戏 / 师徒杯 / 万元激励",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "索拉狂想剧场番剧季",
@@ -1644,7 +2190,10 @@
     "url": "https://www.bilibili.com/blackboard/era/NIBounwmyRHhGz1C.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 鸣潮 / 流量扶持 / 高额奖金"
+    "notes": "官方有奖活动标签：综合 / 鸣潮 / 流量扶持 / 高额奖金",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI启蒙动画创作大赛5.0",
@@ -1653,7 +2202,10 @@
     "url": "https://www.bilibili.com/blackboard/era/RSDotGyLC8tLnuie.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：亲子 / 启蒙动画"
+    "notes": "官方有奖活动标签：亲子 / 启蒙动画",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "声生不息金曲企划·天涯共此时",
@@ -1662,7 +2214,10 @@
     "url": "https://www.bilibili.com/blackboard/era/HLpzhP5tvQFx2UY1.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 综艺 / 娱乐"
+    "notes": "官方有奖活动标签：综合 / 综艺 / 娱乐",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "2026商业财经哔门会",
@@ -1671,7 +2226,10 @@
     "url": "https://www.bilibili.com/blackboard/era/s3qNYXQ3uIRM1foX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：知识 / 商业财经 / 年度观察 / 有奖征稿"
+    "notes": "官方有奖活动标签：知识 / 商业财经 / 年度观察 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI无限竞技场",
@@ -1680,7 +2238,10 @@
     "url": "https://www.bilibili.com/blackboard/era/aiarena.html?bsource=activity_aiarena_ad_01",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 人工智能 / 科技数码"
+    "notes": "官方有奖活动标签：综合 / 人工智能 / 科技数码",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "蓝色星原旅谣二创",
@@ -1689,7 +2250,10 @@
     "url": "https://www.bilibili.com/blackboard/era/J2dvzESiYaYLXwNr.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 蓝色星原 / 高额奖池 / 二创"
+    "notes": "官方有奖活动标签：综合 / 蓝色星原 / 高额奖池 / 二创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "哔看新书！",
@@ -1698,7 +2262,10 @@
     "url": "https://www.bilibili.com/blackboard/era/1cwjEuNddeKxtSO9.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：知识 / 读书 / 哔看新书"
+    "notes": "官方有奖活动标签：知识 / 读书 / 哔看新书",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "年度哔哔法庭",
@@ -1707,7 +2274,10 @@
     "url": "https://www.bilibili.com/blackboard/era/yTnTgjdzuo4vgasX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：知识"
+    "notes": "官方有奖活动标签：知识",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "冬日户外冒险季",
@@ -1716,7 +2286,10 @@
     "url": "https://www.bilibili.com/blackboard/era/hrMxnPP4Qb3eWgJb.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 户外"
+    "notes": "官方有奖活动标签：综合 / 户外",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "荣耀影像创作者计划",
@@ -1725,7 +2298,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ismeNwF52BJ6wGZv.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：科技数码"
+    "notes": "官方有奖活动标签：科技数码",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "实拍影像大赛",
@@ -1734,7 +2310,10 @@
     "url": "https://www.bilibili.com/blackboard/era/1KIdT6xSVloTql6j.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：科技数码 / 科技 / 摄影"
+    "notes": "官方有奖活动标签：科技数码 / 科技 / 摄影",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI春晚2027有奖征稿",
@@ -1743,7 +2322,10 @@
     "url": "https://www.bilibili.com/blackboard/era/eGer8UVYjstylmXX.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / AI春晚 / AI"
+    "notes": "官方有奖活动标签：综合 / AI春晚 / AI",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "UP主IP企划-征稿",
@@ -1752,7 +2334,10 @@
     "url": "https://www.bilibili.com/blackboard/era/JnN5W9nA30U3f3XV.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / UP主IP / 系列IP / 系列化"
+    "notes": "官方有奖活动标签：综合 / UP主IP / 系列IP / 系列化",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili次元干杯-宅舞城市快闪计划2.0",
@@ -1761,7 +2346,10 @@
     "url": "https://www.bilibili.com/blackboard/era/gdikMRkwfgBSen49.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：舞蹈 / 宅舞 / 随舞 / 快闪"
+    "notes": "官方有奖活动标签：舞蹈 / 宅舞 / 随舞 / 快闪",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "世界新想象UP计划",
@@ -1770,7 +2358,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ZcXjdSbZEofRT9fw.html?auto_media_playback=1",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：科技数码"
+    "notes": "官方有奖活动标签：科技数码",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "冬日出发灵感簿",
@@ -1779,7 +2370,10 @@
     "url": "https://www.bilibili.com/blackboard/era/baSJAdEpmoZLiESo.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 旅游 / 冬季旅行 / 出行"
+    "notes": "官方有奖活动标签：综合 / 旅游 / 冬季旅行 / 出行",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "冬眠夜务所",
@@ -1788,7 +2382,10 @@
     "url": "https://www.bilibili.com/blackboard/era/g9dm7k1laatITO11.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 助眠 / ASMR / 失眠"
+    "notes": "官方有奖活动标签：综合 / 助眠 / ASMR / 失眠",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "哔需健康·冬日充能季",
@@ -1797,7 +2394,10 @@
     "url": "https://www.bilibili.com/blackboard/era/bxjkwinter2026H5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 健康科普 / 有奖征稿"
+    "notes": "官方有奖活动标签：综合 / 健康科普 / 有奖征稿",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "时代情绪图鉴",
@@ -1806,7 +2406,10 @@
     "url": "https://www.bilibili.com/blackboard/era/GQWqtXUw3oWgd0dV.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 社会 / 心理 / 情感"
+    "notes": "官方有奖活动标签：综合 / 社会 / 心理 / 情感",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "美食日常随手拍3.0",
@@ -1815,7 +2418,10 @@
     "url": "https://www.bilibili.com/opus/1277142477247086600?spm_id_from=333.1387.0.0",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：美食 / 美食vlog / 美食挑战 / 新年聚餐"
+    "notes": "官方有奖活动标签：美食 / 美食vlog / 美食挑战 / 新年聚餐",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "打工人嘴替短剧大赛",
@@ -1824,7 +2430,10 @@
     "url": "https://www.bilibili.com/blackboard/era/ixadT7Z2BilHdP3E.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 职场 / 打工人"
+    "notes": "官方有奖活动标签：综合 / 职场 / 打工人",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "喜人奇妙夜二创企划",
@@ -1833,7 +2442,10 @@
     "url": "https://www.bilibili.com/blackboard/era/DzngK9M0nSJPwxhu.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：综合 / 喜剧 / 喜人 / 二创"
+    "notes": "官方有奖活动标签：综合 / 喜剧 / 喜人 / 二创",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "今天当个语言家 2.0",
@@ -1842,7 +2454,10 @@
     "url": "https://www.bilibili.com/blackboard/era/language02.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：知识 / 现金激励 / 流量扶持 / 学语言"
+    "notes": "官方有奖活动标签：知识 / 现金激励 / 流量扶持 / 学语言",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "B站好片有奖种草",
@@ -1851,7 +2466,10 @@
     "url": "https://www.bilibili.com/blackboard/era/N5GAqrUnSdiLXLLm.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "发电不免费，收益无上限！"
+    "notes": "发电不免费，收益无上限！",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "我家有点东西",
@@ -1860,7 +2478,10 @@
     "url": "https://www.bilibili.com/blackboard/era/e3413432vQmi7nhORy.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：家装房产 / 家电 / 家装 / 家居"
+    "notes": "官方有奖活动标签：家装房产 / 家电 / 家装 / 家居",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "碧蓝航线9周年生日快乐",
@@ -1869,7 +2490,10 @@
     "url": "https://www.bilibili.com/blackboard/era/OO0NJTgtcp9S0gDV.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "碧蓝航线9周年生日快乐"
+    "notes": "碧蓝航线9周年生日快乐",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili深潜计划",
@@ -1878,7 +2502,10 @@
     "url": "https://www.bilibili.com/blackboard/era/TVcoiPOAClYj9CLj.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：知识 / 上市企业 / 独家实拍"
+    "notes": "官方有奖活动标签：知识 / 上市企业 / 独家实拍",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "我拍我热爱话题征稿",
@@ -1887,7 +2514,10 @@
     "url": "https://www.bilibili.com/blackboard/era/bnM3QPihetTi2wj8.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：科技数码"
+    "notes": "官方有奖活动标签：科技数码",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "AI创造公开赛S2",
@@ -1896,7 +2526,10 @@
     "url": "https://www.bilibili.com/blackboard/era/dPixAU5V79DDaMIX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方有奖活动标签：人工智能"
+    "notes": "官方有奖活动标签：人工智能",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "哔哩哔哩快乐奖学金页面",
@@ -1905,7 +2538,10 @@
     "url": "https://www.bilibili.com/blackboard/activity-iax2i4BkkP.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "上B站，发“哈哈哈”！"
+    "notes": "上B站，发“哈哈哈”！",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "闪耀吧噜咪创作者激励计划",
@@ -1914,7 +2550,10 @@
     "url": "https://www.bilibili.com/blackboard/era/VdeI1uCihMICAlxI.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "今日电影盲盒",
@@ -1923,7 +2562,10 @@
     "url": "https://www.bilibili.com/blackboard/bilibilimovie-blindbox-web.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准；长期活动页，截止日期可能为占位值"
+    "notes": "官方活动列表收录的进行中活动，规则与奖励以活动页为准；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "bilibili胶囊计划",
@@ -1932,7 +2574,10 @@
     "url": "https://www.bilibili.com/blackboard/era/bJWVOX7IKagv4IbS.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
-    "notes": "原创动画短片集；长期活动页，截止日期可能为占位值"
+    "notes": "原创动画短片集；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三谋×游戏区创作者激励计划",
@@ -1941,7 +2586,10 @@
     "url": "https://www.bilibili.com/blackboard/era/pmTsLMHng1NoHWOf.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"
+    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三谋×时尚区创作者激励计划",
@@ -1950,7 +2598,10 @@
     "url": "https://www.bilibili.com/blackboard/era/7WwY1TICHfz7fe97.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"
+    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三谋×知识区创作者激励计划",
@@ -1959,7 +2610,10 @@
     "url": "https://www.bilibili.com/blackboard/era/7RiXoqFnQu4b27Bb.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"
+    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三谋×鬼畜区创作者激励计划",
@@ -1968,7 +2622,10 @@
     "url": "https://www.bilibili.com/blackboard/era/am59IkSCjRf8c4YJ.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"
+    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   },
   {
     "name": "三谋周年庆创作者激励计划",
@@ -1977,6 +2634,9 @@
     "url": "https://www.bilibili.com/blackboard/era/RC98R6141aBTdhhi.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
-    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"
+    "notes": "直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": ""
   }
 ]

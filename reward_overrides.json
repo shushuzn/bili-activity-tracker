@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-17",
+  "note": "人工核对台账：按活动页 URL 记录奖励摘要。只有填写了 reward_summary 与 verified_at 的条目，看板才会显示“已核对奖励”。",
+  "items": {
+    "https://www.bilibili.com/blackboard/era/Q7Rl7b8YPfmvGawe.html": {
+      "name": "BLG冠军皮肤设计大赛",
+      "reward_type": "cash",
+      "reward_summary": "原创手绘奖瓜分 12400 元；AI 创意奖瓜分 6500 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ibbKKvQZlcY4Q8AY.html": {
+      "name": "王者荣耀12月UP主激励计划",
+      "reward_type": "cash",
+      "reward_summary": "多档瓜分奖：按累计投稿天数、累计播放量及单稿播放量分档，单档奖池 10000–15000 元；部分档位要求起始粉丝量不超过 10 万。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/A0FSMCW7tB9tO3qs.html": {
+      "name": "异人之下游戏UP主激励计划",
+      "reward_type": "cash",
+      "reward_summary": "按单稿播放量分档瓜分：1 万播放对应 1 万元奖池，10 万 / 30 万播放对应 2 万元奖池，50 万播放对应 3 万元奖池。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/UQ1Pc85RoAwTNK4L.html": {
+      "name": "千问大小姐驾到",
+      "reward_type": "cash",
+      "reward_summary": "单稿播放量达 2000 瓜分 1000 元；单稿弹幕量达 500 瓜分 800 元；连续投稿 5 天瓜分 500 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/seb2c73Odf90bzIK.html": {
+      "name": "27届 | bilibili考研季 有奖征稿",
+      "reward_type": "cash",
+      "reward_summary": "爆款高播奖瓜分 2000 元；潜力无限奖瓜分 2000 元。",
+      "verified_at": "2026-12-17"
+    }
+  }
+}

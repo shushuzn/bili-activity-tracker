@@ -22,6 +22,7 @@ BASE_DIR = Path(__file__).resolve().parent
 CSV_PATH = BASE_DIR / "activities.csv"
 JSON_PATH = BASE_DIR / "data" / "activities.json"
 INDEX_PATH = BASE_DIR / "index.html"
+REWARDS_PATH = BASE_DIR / "reward_overrides.json"
 
 CST = timezone(timedelta(hours=8))
 HOT_API = "https://api.bilibili.com/x/activity_components/video_activity/hot_activity?ps=20&pn={pn}"
@@ -30,7 +31,8 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
     "Referer": "https://www.bilibili.com/blackboard/era/reward-activity-list-page.html",
 }
-FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes"]
+FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes", "reward_type", "reward_summary", "reward_verified_at"]
+REWARD_TYPES = {"cash", "mixed", "goods", "flow", "other"}
 
 # 已人工核对过的活动：用更准确的规则描述覆盖接口摘要
 OVERRIDES = {
@@ -261,7 +263,35 @@ def build() -> list[dict]:
 
     order = {"3": 0, "2": 1, "1": 2}
     result = sorted(dedup.values(), key=lambda r: (order.get(str(r["priority"]), 9), r["end_date"], r["name"]))
+    overrides = load_reward_overrides()
+    for row in result:
+        apply_reward(row, overrides)
     return result
+
+
+def load_reward_overrides() -> dict:
+    """读取人工核对的奖励台账（按活动 URL 索引）。"""
+    if not REWARDS_PATH.exists():
+        return {}
+    data = json.loads(REWARDS_PATH.read_text(encoding="utf-8"))
+    items = data.get("items") if isinstance(data, dict) and "items" in data else data
+    return items if isinstance(items, dict) else {}
+
+
+def apply_reward(row: dict, overrides: dict) -> dict:
+    item = overrides.get(row.get("url", "")) or {}
+    summary = str(item.get("reward_summary") or "").strip()
+    verified = str(item.get("verified_at") or "").strip()
+    rtype = str(item.get("reward_type") or "").strip()
+    if summary and verified:
+        row["reward_type"] = rtype if rtype in REWARD_TYPES else "other"
+        row["reward_summary"] = summary
+        row["reward_verified_at"] = verified
+    else:
+        row["reward_type"] = ""
+        row["reward_summary"] = ""
+        row["reward_verified_at"] = ""
+    return row
 
 
 def write_outputs(rows: list[dict], today: str) -> None:
