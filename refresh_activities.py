@@ -23,6 +23,7 @@ CSV_PATH = BASE_DIR / "activities.csv"
 JSON_PATH = BASE_DIR / "data" / "activities.json"
 INDEX_PATH = BASE_DIR / "index.html"
 REWARDS_PATH = BASE_DIR / "reward_overrides.json"
+AIGC_PATH = BASE_DIR / "aigc_overrides.json"
 
 CST = timezone(timedelta(hours=8))
 HOT_API = "https://api.bilibili.com/x/activity_components/video_activity/hot_activity?ps=20&pn={pn}"
@@ -31,7 +32,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
     "Referer": "https://www.bilibili.com/blackboard/era/reward-activity-list-page.html",
 }
-FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes", "reward_type", "reward_summary", "reward_verified_at"]
+FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes", "reward_type", "reward_summary", "reward_verified_at", "aigc_role", "aigc_note"]
 REWARD_TYPES = {"cash", "mixed", "goods", "flow", "other", "unknown"}
 
 # 已人工核对过的活动：用更准确的规则描述覆盖接口摘要
@@ -269,6 +270,23 @@ def build() -> list[dict]:
     return result
 
 
+def load_aigc_overrides() -> dict:
+    """读取人工归类的 AIGC 活动标签（按活动 URL 索引）。"""
+    if not AIGC_PATH.exists():
+        return {}
+    data = json.loads(AIGC_PATH.read_text(encoding="utf-8"))
+    items = data.get("items") if isinstance(data, dict) and "items" in data else data
+    return items if isinstance(items, dict) else {}
+
+
+def apply_aigc(row: dict, overrides: dict) -> dict:
+    item = overrides.get(row.get("url", "")) or {}
+    role = str(item.get("role") or "").strip()
+    row["aigc_role"] = role if role in {"core", "track"} else ""
+    row["aigc_note"] = str(item.get("note") or "").strip() if row["aigc_role"] else ""
+    return row
+
+
 def load_reward_overrides() -> dict:
     """读取人工核对的奖励台账（按活动 URL 索引）。"""
     if not REWARDS_PATH.exists():
@@ -295,6 +313,9 @@ def apply_reward(row: dict, overrides: dict) -> dict:
 
 
 def write_outputs(rows: list[dict], today: str) -> None:
+    aigc_overrides = load_aigc_overrides()
+    for row in rows:
+        apply_aigc(row, aigc_overrides)
     with CSV_PATH.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS)
         writer.writeheader()

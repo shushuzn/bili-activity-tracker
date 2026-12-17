@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-17",
+  "note": "人工归类的 AIGC 活动：core=核心 AIGC 创作活动；track=综合活动中的 AIGC 赛道/奖项。仅收录当前未截止的有效活动。",
+  "items": {
+    "https://www.bilibili.com/blackboard/era/wgWAgVgnLc5po0Yi.html": {
+      "name": "AI脑洞创作大赛",
+      "role": "core",
+      "note": "AI 脑洞/短剧内容创作，设每周瓜分奖、赛道精选奖和全民瓜分奖。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Vx4X5XWxWTSuEugf.html": {
+      "name": "AI月月抢位赛",
+      "role": "core",
+      "note": "AI 内容投稿赛，页面奖池配置显示瓜分 1 万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/K8CIXZ1CrhPDMrQa.html": {
+      "name": "联名2AIMV大赛",
+      "role": "core",
+      "note": "AI 音乐 MV 创作，奖池最高 1 万元并含 updream 积分。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/KdM98Vcn9mIuu9Ql.html": {
+      "name": "AI鬼畜渲染大赛第二期",
+      "role": "core",
+      "note": "AI 鬼畜/渲染二创征集。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/S31nDTige3yZSIWE.html": {
+      "name": "AI人生重开剧场",
+      "role": "core",
+      "note": "AI 人生重开/短剧向征稿，瓜分 5000 元，早鸟投稿现金翻倍。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/m3bSbBh17KrjONDh.html": {
+      "name": "因缘精灵补给站",
+      "role": "core",
+      "note": "页面标题为「因缘灵感补给站」，投稿瓜分万元奖池并赢 updream 积分（AI 标签）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ECOfPdPhByZ4QE9O.html": {
+      "name": "AI整活放映厅",
+      "role": "core",
+      "note": "AI 整活二创征稿，双周开奖。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/pUBwW7P9WmxFApUV.html": {
+      "name": "AI全民制作人四期",
+      "role": "core",
+      "note": "AI 剧情大片/制作人征稿，周周精选奖瓜分 3000 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/A31U95J6Xc9zqWGw.html": {
+      "name": "B站AI影视片场",
+      "role": "core",
+      "note": "AI 影视创作活动，瓜分 10 万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/RSDotGyLC8tLnuie.html": {
+      "name": "AI启蒙动画创作大赛5.0",
+      "role": "core",
+      "note": "AI 启蒙动画创作大赛，瓜分 5.2 万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/eGer8UVYjstylmXX.html": {
+      "name": "AI春晚2027有奖征稿",
+      "role": "core",
+      "note": "AI 春晚主题有奖征稿。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/dPixAU5V79DDaMIX.html": {
+      "name": "AI创造公开赛S2",
+      "role": "core",
+      "note": "B站 AI 创造公开赛第二季。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Q7Rl7b8YPfmvGawe.html": {
+      "name": "BLG冠军皮肤设计大赛",
+      "role": "track",
+      "note": "同场设 AI 创意奖，瓜分 6500 元；另有原创手绘赛道。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wp8HEoFMlApBEbsB.html": {
+      "name": "CS赛事三重奏",
+      "role": "track",
+      "note": "设 AI 选手魔性剧场奖，奖池 1.5 万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1279036682359799808?spm_id_from=333.1387.0.0": {
+      "name": "复联5叨叨小会",
+      "role": "track",
+      "note": "复联5平行宇宙赛道可结合 AI/鬼畜/动画二创，单稿≥1万/10万播放各瓜分 1 万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/s3qNYXQ3uIRM1foX.html": {
+      "name": "2026商业财经哔门会",
+      "role": "track",
+      "note": "设 AI 点石成金创作奖，瓜分 8880 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ixadT7Z2BilHdP3E.html": {
+      "name": "打工人嘴替短剧大赛",
+      "role": "track",
+      "note": "设 AI 赛道，瓜分 1000 元。",
+      "verified_at": "2026-12-17"
+    }
+  }
+}
