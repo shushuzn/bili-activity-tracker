@@ -1,5 +1,11 @@
 # Bilibili 公开活动信息提醒工具
 
+## 网页入口
+
+**在线看板：https://shushuzn.github.io/bili-activity-tracker/**
+
+看板收录当前进行中的官方征稿活动，支持状态筛选、关键词搜索、优先级/截止时间排序和倒计时提醒。
+
 ## 定位
 
 仅用于**公开活动信息整理、去重、优先级排序和截止提醒**。工具不会自动报名、自动投稿、自动点赞/投币/评论、自动抽奖或领取奖励；所有参与动作必须由本人在 B 站官方客户端或网页完成。
@@ -8,6 +14,8 @@
 
 ```text
 bili-activity-tracker/
+├── index.html              # GitHub Pages 看板（内联活动数据）
+├── data/activities.json    # 活动数据 JSON 备份
 ├── README.md
 ├── activities.example.csv
 ├── activities.csv
