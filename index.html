@@ -308,7 +308,7 @@
     @media (hover: hover) {
       .cal-btn:hover { border-color: var(--pink); color: #d94f7d; background: #fff9fb; box-shadow: 0 6px 18px rgba(251,114,153,.12); }
     }
-    .cal-btn:focus-visible, .share-btn:focus-visible, .chip:focus-visible, .cat-chip:focus-visible, .load-more:focus-visible, .go:focus-visible, .to-top:focus-visible, .empty-reset:focus-visible, .hero-cta:focus-visible {
+    .cal-btn:focus-visible, .share-btn:focus-visible, .chip:focus-visible, .cat-chip:focus-visible, .load-more:focus-visible, .go:focus-visible, .to-top:focus-visible, .empty-reset:focus-visible, .hero-cta:focus-visible, .plan-btn:focus-visible {
       outline: 2px solid var(--pink);
       outline-offset: 2px;
     }
@@ -501,6 +501,33 @@
     .status.REMIND { background: #ffedd8; color: #d96b00; border-color: #ffe0bd; }
     .status.LONG { background: #efe9ff; color: #6b4fd8; border-color: #e0d7ff; }
     .status.EXPIRED { background: #ffe4e9; color: #d63e62; border-color: #ffd1da; }
+    .card-side {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+    .plan-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid #e2e5e9;
+      background: #fff;
+      color: #9aa0a8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .15s, border-color .15s, color .15s, transform .15s;
+    }
+    .plan-btn svg { width: 16px; height: 16px; }
+    .plan-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, #fff0f6, #ffe3ee);
+      border-color: #ffc7dc;
+      color: #e2558b;
+    }
+    @media (hover: hover) {
+      .plan-btn:hover { border-color: #ffc7dc; color: #e2558b; transform: translateY(-1px); }
+    }
 
     .timeline {
       background: #f9fafc;
@@ -753,6 +780,8 @@
       .tags { margin-bottom: 6px; }
       .card h2 { font-size: 17px; }
       .status { font-size: 11.5px; padding: 4px 9px; }
+      .card-side { gap: 6px; }
+      .plan-btn { width: 36px; height: 36px; }
       .timeline { padding: 10px 12px; border-radius: 12px; }
       .deadline { font-size: 12.5px; }
       .deadline strong { font-size: 14px; }
@@ -1089,9 +1118,21 @@
     const WINDOW_DAYS = 60;
     const PAGE_SIZE = 24;
 const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: PAGE_SIZE };
-    const VALID_STATUS = new Set(['all', 'REMIND', 'ACTIVE', 'LONG', 'EXPIRED']);
+    const VALID_STATUS = new Set(['all', 'REMIND', 'ACTIVE', 'LONG', 'EXPIRED', 'PLAN']);
     const VALID_SORT = new Set(['priority', 'deadline']);
     const VALID_CATS = new Set(activities.map(a => a.category));
+    const PLAN_KEY = 'bili-activity-plan-v1';
+    function activityKey(a) { return a.url + '|' + a.name; }
+    function loadSaved() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(PLAN_KEY) || '[]');
+        return new Set(Array.isArray(raw) ? raw.filter(x => typeof x === 'string') : []);
+      } catch (e) { return new Set(); }
+    }
+    function persistSaved() {
+      try { localStorage.setItem(PLAN_KEY, JSON.stringify([...saved])); } catch (e) {}
+    }
+    const saved = loadSaved();
 
     function readStateFromURL() {
       const p = new URLSearchParams(location.search);
@@ -1158,15 +1199,17 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
         LONG: all.filter(a => a.st === 'LONG').length,
         EXPIRED: all.filter(a => a.st === 'EXPIRED').length
       };
+      const savedCount = all.filter(a => saved.has(activityKey(a))).length;
       const defs = [
         ['all', '全部', counts.all],
         ['REMIND', '即将截止', counts.REMIND],
         ['ACTIVE', '进行中', counts.ACTIVE],
         ['LONG', '长期活动', counts.LONG],
+        ['PLAN', '我的计划', savedCount],
         ['EXPIRED', '已截止', counts.EXPIRED]
       ];
       document.getElementById('chips').innerHTML = defs
-        .map(([key, label, n]) => `<button class="chip ${state.status === key ? 'active' : ''}" data-status="${key}">${label}<span class="count">${n}</span></button>`)
+        .map(([key, label, n]) => `<button type="button" class="chip ${state.status === key ? 'active' : ''}" data-status="${key}" aria-pressed="${state.status === key}">${label}<span class="count">${n}</span></button>`)
         .join('');
       document.querySelectorAll('.chip').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1181,7 +1224,7 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
       const cats = Object.entries(catCount).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'));
       const catDefs = [['all', '全部领域', all.length], ...cats.map(([k, v]) => [k, k, v])];
       document.getElementById('catChips').innerHTML = catDefs
-        .map(([key, label, n]) => `<button class="cat-chip ${state.category === key ? 'active' : ''}" data-cat="${esc(key)}">${esc(label)}<span class="count">${n}</span></button>`)
+        .map(([key, label, n]) => `<button type="button" class="cat-chip ${state.category === key ? 'active' : ''}" data-cat="${esc(key)}" aria-pressed="${state.category === key}">${esc(label)}<span class="count">${n}</span></button>`)
         .join('');
       document.querySelectorAll('.cat-chip').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1221,10 +1264,15 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
       document.getElementById('stat-remind').textContent = stats.REMIND;
       document.getElementById('stat-long').textContent = stats.LONG;
       document.getElementById('heroRemindCount').textContent = `(${stats.REMIND})`;
+      const planCount = enriched.filter(a => saved.has(activityKey(a))).length;
+      const planCountEl = document.querySelector('.chip[data-status="PLAN"] .count');
+      if (planCountEl) planCountEl.textContent = planCount;
 
       const q = state.q.trim().toLowerCase();
       let items = enriched.filter(a => {
-        if (state.status !== 'all' && a.st !== state.status) return false;
+        if (state.status === 'PLAN') {
+          if (!saved.has(activityKey(a))) return false;
+        } else if (state.status !== 'all' && a.st !== state.status) return false;
         if (state.category !== 'all' && a.category !== state.category) return false;
         if (!q) return true;
         return [a.name, a.category, a.eligibility, a.notes].some(v => String(v).toLowerCase().includes(q));
@@ -1244,7 +1292,10 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
         ? `共 ${activities.length} 个活动 · 当前筛选 ${items.length} 个`
         : `共 ${activities.length} 个活动 · 按优先级与截止时间排序`;
       if (!items.length) {
-        grid.innerHTML = '<div class="empty"><strong>没有匹配的活动</strong>换个状态筛选或搜索词试试。<br><button class="empty-reset" id="resetFilters" type="button">清除全部筛选</button></div>';
+        const planEmpty = state.status === 'PLAN' && !q && state.category === 'all';
+        grid.innerHTML = planEmpty
+          ? '<div class="empty"><strong>还没有加入计划的活动</strong>点击活动卡片右上角的书签图标，把想参加的活动收进来。<br><button class="empty-reset" id="resetFilters" type="button">查看全部活动</button></div>'
+          : '<div class="empty"><strong>没有匹配的活动</strong>换个状态筛选或搜索词试试。<br><button class="empty-reset" id="resetFilters" type="button">清除全部筛选</button></div>';
         loadMore.hidden = true;
         loadWrap.style.display = 'none';
         return;
@@ -1254,6 +1305,9 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
         const totalWindow = Math.max(WINDOW_DAYS, daysBetween(todayStr(), a.end_date) + 1);
         const pct = a.st === 'EXPIRED' ? 0 : Math.max(4, Math.min(100, Math.round(((a.left + 1) / totalWindow) * 100)));
         const leftText = a.st === 'EXPIRED' ? `已截止 ${Math.abs(a.left)} 天` : (a.st === 'LONG' ? '长期有效' : a.left === 0 ? '今天截止' : a.left === 1 ? '明天截止' : `还有 ${a.left} 天`);
+        const key = activityKey(a);
+        const inPlan = saved.has(key);
+        const planLabel = inPlan ? '移出我的计划' : '加入我的计划';
         return `
         <article class="card ${a.st}">
           <div class="card-top">
@@ -1264,7 +1318,12 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
               </div>
               <h2>${esc(a.name)}</h2>
             </div>
-            <span class="status ${a.st}">${statusText(a.st)}</span>
+            <div class="card-side">
+              <span class="status ${a.st}">${statusText(a.st)}</span>
+              <button class="plan-btn" type="button" data-plan="${esc(key)}" aria-pressed="${inPlan}" aria-label="${planLabel}" title="${planLabel}">
+                <svg viewBox="0 0 24 24" fill="${inPlan ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z"/></svg>
+              </button>
+            </div>
           </div>
           <div class="timeline">
             <div class="deadline">
@@ -1307,7 +1366,18 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
     }
 
     document.getElementById('grid').addEventListener('click', e => {
-      if (e.target.closest('#resetFilters')) resetFilters();
+      if (e.target.closest('#resetFilters')) { resetFilters(); return; }
+      const planBtn = e.target.closest('.plan-btn');
+      if (!planBtn) return;
+      const key = planBtn.dataset.plan;
+      const added = !saved.has(key);
+      if (added) saved.add(key); else saved.delete(key);
+      persistSaved();
+      const wasPlanView = state.status === 'PLAN';
+      render();
+      if (wasPlanView && !added) return;
+      const again = [...document.querySelectorAll('.plan-btn')].find(b => b.dataset.plan === key);
+      if (again) again.focus({ preventScroll: true });
     });
 
     document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.limit = PAGE_SIZE; render(); });
