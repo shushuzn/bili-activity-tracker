@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#181b28" />
   <title>B 站活动存续看板</title>
   <meta name="description" content="B 站公开征稿与创作活动的截止时间、参与条件和优先级整理。仅作信息提醒，不自动参与活动。" />
   <style>
@@ -26,7 +27,7 @@
       --shadow: 0 8px 28px rgba(24, 25, 28, .07);
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       background: var(--bg);
@@ -34,9 +35,11 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }
     a { color: inherit; text-decoration: none; }
-    button { font: inherit; cursor: pointer; }
+    button { font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 
     /* ===== 顶部 ===== */
     .hero {
@@ -172,7 +175,7 @@
     .search input {
       border: 0; outline: 0; background: transparent;
       width: 100%; height: 100%;
-      font: inherit; color: var(--ink);
+      font: inherit; font-size: 16px; color: var(--ink);
     }
     .search input::placeholder { color: #9499a0; }
     .sort {
@@ -213,7 +216,9 @@
       font-size: 13px;
       transition: all .15s;
     }
-    .chip:hover { border-color: #c9ccd0; color: var(--ink); }
+    @media (hover: hover) {
+      .chip:hover { border-color: #c9ccd0; color: var(--ink); }
+    }
     .chip.active {
       background: var(--ink);
       border-color: var(--ink);
@@ -257,12 +262,14 @@
     .card.EXPIRED::before { background: var(--red); }
     .card.REMIND { background: linear-gradient(180deg, var(--orange-soft), #fff 46%); border-color: #ffe4c7; }
     .card.EXPIRED { background: linear-gradient(180deg, #fff, #fafafa); opacity: .72; }
-    .card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 34px rgba(24,25,28,.1);
-      border-color: #d6d9dd;
+    @media (hover: hover) {
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 34px rgba(24,25,28,.1);
+        border-color: #d6d9dd;
+      }
+      .card.EXPIRED:hover { transform: none; }
     }
-    .card.EXPIRED:hover { transform: none; }
     .card-top {
       display: flex;
       align-items: flex-start;
@@ -327,7 +334,7 @@
       border-radius: 999px;
       background: #eef0f2;
       overflow: hidden;
-      margin-top: -8px;
+      margin-top: 8px;
     }
     .bar > i {
       display: block;
@@ -380,7 +387,6 @@
       font-weight: 600;
       transition: background .15s, transform .15s;
     }
-    .go:hover { background: #e95c86; transform: translateX(2px); }
     .go svg { width: 14px; height: 14px; }
     .card.EXPIRED .go { background: #c7cad0; pointer-events: none; }
 
@@ -422,19 +428,93 @@
       gap: 8px;
     }
 
+    .lbl-short { display: none; }
+
+    .to-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      z-index: 30;
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 22px rgba(24,25,28,.28);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .to-top svg { width: 20px; height: 20px; }
+    .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+
+    @media (hover: hover) {
+      .go:hover { background: #e95c86; transform: translateX(2px); }
+    }
+
     @media (max-width: 860px) {
-      .stats { grid-template-columns: repeat(2, 1fr); }
       .grid { grid-template-columns: 1fr; }
     }
-    @media (max-width: 520px) {
-      .hero-inner { padding: 40px 18px 84px; }
-      main { padding: 0 16px 44px; }
-      .stat .num { font-size: 26px; }
-      .card { padding: 18px 18px 16px; }
-      .card-top { flex-direction: column; }
-      .field { grid-template-columns: 1fr; gap: 0; }
-      .card-foot { flex-direction: column; align-items: stretch; }
-      .go { justify-content: center; }
+    @media (max-width: 640px) {
+      .hero-inner { padding: 28px 16px 72px; }
+      .kicker { font-size: 12px; padding: 4px 11px; }
+      h1 { margin: 14px 0 8px; font-size: 31px; }
+      .hero p { font-size: 13.5px; line-height: 1.6; }
+      .hero-meta { margin-top: 16px; gap: 8px 14px; font-size: 12px; }
+      .hero-meta span:nth-child(3) { display: none; }
+      main { margin-top: -50px; padding: 0 12px calc(34px + env(safe-area-inset-bottom, 0px)); }
+      .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
+      .stat { padding: 12px 6px; border-radius: 14px; text-align: center; }
+      .stat .num { font-size: 24px; }
+      .stat .label { font-size: 11px; margin-top: 2px; line-height: 1.3; white-space: nowrap; }
+      .lbl-long { display: none; }
+      .lbl-short { display: inline; }
+      .toolbar { gap: 10px; margin-bottom: 10px; }
+      .search { flex: 1 1 100%; height: 46px; padding: 0 14px; }
+      .sort { width: 100%; justify-content: space-between; }
+      .sort select { flex: 1; height: 44px; }
+      .chips {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 8px;
+        margin: 0 -12px 14px;
+        padding: 2px 12px 4px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .chips::-webkit-scrollbar { display: none; }
+      .chip { flex: none; padding: 8px 14px; min-height: 38px; }
+      .grid { gap: 12px; }
+      .card { padding: 16px 16px 14px; gap: 12px; border-radius: 16px; }
+      .card::before { width: 3px; }
+      .card-top { flex-direction: row; gap: 10px; }
+      .tags { margin-bottom: 6px; }
+      .card h2 { font-size: 17px; }
+      .status { font-size: 11.5px; padding: 4px 9px; }
+      .deadline { font-size: 12.5px; }
+      .deadline strong { font-size: 14px; }
+      .bar { height: 5px; margin-top: 7px; }
+      .fields { gap: 7px; }
+      .field { grid-template-columns: 1fr; gap: 0; font-size: 13px; }
+      .field dt { font-size: 11.5px; line-height: 1.5; }
+      .field dd { line-height: 1.55; }
+      .card-foot { flex-direction: column; align-items: stretch; padding-top: 12px; gap: 0; }
+      .card-foot .note { display: none; }
+      .go { width: 100%; justify-content: center; min-height: 44px; padding: 11px 16px; font-size: 14px; }
+      .notice { margin-top: 20px; padding: 14px; gap: 10px; border-radius: 14px; font-size: 12.5px; }
+      .notice svg { width: 17px; height: 17px; }
+      footer { flex-direction: column; padding: 0 16px calc(26px + env(safe-area-inset-bottom, 0px)); font-size: 12px; gap: 4px; }
+    }
+    @media (max-width: 360px) {
+      h1 { font-size: 27px; }
+      .stat .num { font-size: 21px; }
+      .stat .label { font-size: 10px; }
+      .card h2 { font-size: 16px; }
     }
   </style>
 </head>
@@ -463,9 +543,9 @@
 
   <main>
     <section class="stats" aria-label="概览">
-      <div class="stat total"><div class="num" id="stat-total">0</div><div class="label">收录活动</div></div>
+      <div class="stat total"><div class="num" id="stat-total">0</div><div class="label"><span class="lbl-long">收录活动</span><span class="lbl-short">收录</span></div></div>
       <div class="stat active"><div class="num" id="stat-active">0</div><div class="label">进行中</div></div>
-      <div class="stat remind"><div class="num" id="stat-remind">0</div><div class="label">7 天内截止</div></div>
+      <div class="stat remind"><div class="num" id="stat-remind">0</div><div class="label"><span class="lbl-long">7 天内截止</span><span class="lbl-short">7 天内</span></div></div>
       <div class="stat expired"><div class="num" id="stat-expired">0</div><div class="label">已截止</div></div>
     </section>
 
@@ -498,6 +578,10 @@
     <span>数据来源：B 站官方活动公告与专栏 · 最近核对 2026-12-17</span>
     <span>仅信息提醒 · 手动参与</span>
   </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
 
   <script>
     const activities = [
@@ -636,6 +720,14 @@
 
     renderChips();
     render();
+
+    const toTop = document.getElementById('toTop');
+    function onScroll() {
+      toTop.classList.toggle('show', window.scrollY > 320);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    onScroll();
   </script>
 </body>
 </html>
