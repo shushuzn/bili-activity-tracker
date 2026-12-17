@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""从 B 站官方公开活动列表刷新本看板的活动数据。
+"""从 B 站官方公开接口刷新本看板的活动数据。
 
-仅请求公开的 activity/page/list 接口，不使用账号登录态、Cookie，
-不执行任何报名、投稿、互动、抽奖或领奖动作。
+数据源：
+1. 官方「有奖活动」列表：activity_components/video_activity/hot_activity
+2. 官方「活动列表」：x/activity/page/list
+
+仅请求公开接口，不使用账号登录态、Cookie，不执行任何报名、投稿、互动、抽奖或领奖动作。
 """
 from __future__ import annotations
 
@@ -21,43 +24,13 @@ JSON_PATH = BASE_DIR / "data" / "activities.json"
 INDEX_PATH = BASE_DIR / "index.html"
 
 CST = timezone(timedelta(hours=8))
-API = "https://api.bilibili.com/x/activity/page/list?plat=1,3&mold=0&http=3&pn={pn}&ps=20"
+HOT_API = "https://api.bilibili.com/x/activity_components/video_activity/hot_activity?ps=20&pn={pn}"
+PAGE_API = "https://api.bilibili.com/x/activity/page/list?plat=1,3&mold=0&http=3&pn={pn}&ps=20"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
-    "Referer": "https://www.bilibili.com/blackboard/activity-list.html",
+    "Referer": "https://www.bilibili.com/blackboard/era/reward-activity-list-page.html",
 }
 FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes"]
-
-# 人工核对过、但不在网页版活动中心的补充活动
-CURATED_EXTRAS = [
-    {
-        "name": "王者荣耀12月UP主激励计划",
-        "category": "游戏",
-        "end_date": "2026-12-28",
-        "url": "https://link.bilibili.com/p/eden/news?mid=481955831#/newsdetail?id=5243",
-        "eligibility": "首次公开原创视频；≥15秒；选择 #王者荣耀UP主激励计划 话题并加【王者荣耀】标签",
-        "priority": "3",
-        "notes": "瓜分赛道可叠加；定向赛道每人仅取最高奖；已领其他活动奖励或商单稿件不参与评选",
-    },
-    {
-        "name": "CS2赛事三重奏征稿",
-        "category": "游戏",
-        "end_date": "2026-12-31",
-        "url": "https://link.bilibili.com/p/eden/news?native.theme=1&native_theme=1#/newsdetail?id=5216",
-        "eligibility": "首次公开原创CS/CS2主题视频；≥15秒；投稿时关联 #CS2# 或 #CS：GO# 及对应赛事话题",
-        "priority": "3",
-        "notes": "奖池含爆款瓜分、持续更新、新人创作、赛事主题、明星选手、系列栏目、AI剧场；商单稿件不参与结算",
-    },
-    {
-        "name": "新年晚会哔看企划-跨年篇",
-        "category": "娱乐",
-        "end_date": "2027-01-15",
-        "url": "https://www.bilibili.com/opus/1281674217491791878",
-        "eligibility": "2026-2027各地跨年晚会主题二创；投稿至娱乐区；≥30秒；添加 #新年晚会哔看企划 话题",
-        "priority": "2",
-        "notes": "单项奖 TOP1 1000元、TOP2 800元、TOP3 600元、TOP4-5 300元；宝藏安利奖需播放量≥1万并瓜分2000元",
-    },
-]
 
 # 已人工核对过的活动：用更准确的规则描述覆盖接口摘要
 OVERRIDES = {
@@ -68,45 +41,118 @@ OVERRIDES = {
     }
 }
 
+CATEGORY_BY_LABEL = {
+    "游戏": "游戏",
+    "知识": "知识",
+    "影视": "影视",
+    "音乐": "音乐",
+    "动画": "动画",
+    "番剧": "动画",
+    "国创": "动画",
+    "科技数码": "科技",
+    "科技": "科技",
+    "AI": "科技",
+    "人工智能": "科技",
+    "汽车": "科技",
+    "时尚美妆": "生活",
+    "美食": "生活",
+    "亲子": "生活",
+    "生活": "生活",
+    "生活兴趣": "生活",
+    "户外": "生活",
+    "旅游": "生活",
+    "舞蹈": "娱乐",
+    "鬼畜": "娱乐",
+    "娱乐": "娱乐",
+    "综艺": "娱乐",
+    "同人": "同人",
+    "Bonly": "同人",
+    "小剧场": "影视",
+    "电影": "影视",
+    "电视剧": "影视",
+}
 
-def fetch_page(pn: int) -> dict:
-    req = urllib.request.Request(API.format(pn=pn), headers=HEADERS)
+GAME_WORDS = [
+    "王者", "第五人格", "蛋仔", "鸣潮", "明日方舟", "洛克王国", "碧蓝航线", "暖暖", "少女前线",
+    "白银之城", "星布谷地", "山海奇旅", "命运扳机", "异人之下", "弧光猎人", "CS", "闪耀吧",
+    "三谋", "物华弥新", "阴阳师", "游戏", "IVL", "赛事", "原神", "异环", "蓝色星原", "伊莫",
+    "重返未来", "战双", "雀魂", "火影忍者", "穿越火线", "和平精英", "逆水寒", "魔兽世界", "超自然",
+    "遗忘之海", "因缘精灵", "燕云", "永劫无间", "无畏契约", "金铲铲", "英雄联盟", "赛马娘", "崩坏",
+]
+
+
+def fetch_json(url: str, retries: int = 3) -> dict:
+    req = urllib.request.Request(url, headers=HEADERS)
     last_err = None
-    for _ in range(3):
+    for _ in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=20) as resp:
                 data = json.load(resp)
             if data.get("code") == 0:
                 return data.get("data") or {}
             last_err = RuntimeError(f"API code={data.get('code')} {data.get('message')}")
-        except Exception as exc:  # network hiccup: retry once
+        except Exception as exc:
             last_err = exc
         time.sleep(0.4)
-    raise RuntimeError(f"fetch page {pn} failed: {last_err}")
+    raise RuntimeError(f"fetch failed {url}: {last_err}")
 
 
-def fetch_all() -> list[dict]:
-    first = fetch_page(1)
+def fetch_hot() -> list[dict]:
+    first = fetch_json(HOT_API.format(pn=1))
+    total = int((first.get("page") or {}).get("total") or 0)
+    items = list(first.get("list") or [])
+    pages = (total + 19) // 20
+    if pages > 1:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            results = list(pool.map(lambda pn: fetch_json(HOT_API.format(pn=pn)), range(2, pages + 1)))
+        for data in results:
+            items.extend(data.get("list") or [])
+    return items
+
+
+def fetch_page_list() -> list[dict]:
+    first = fetch_json(PAGE_API.format(pn=1))
     total = int(first.get("total") or 0)
     items = list(first.get("list") or [])
     size = len(items) or 20
     pages = (total + size - 1) // size
     if pages > 1:
         with ThreadPoolExecutor(max_workers=8) as pool:
-            results = list(pool.map(fetch_page, range(2, pages + 1)))
+            results = list(pool.map(lambda pn: fetch_json(PAGE_API.format(pn=pn)), range(2, pages + 1)))
         for data in results:
             items.extend(data.get("list") or [])
     return items
 
 
-def classify(name: str) -> str:
-    if any(k in name for k in ["Bonly", "bilibilionly", "同人会", "同人创作"]):
+def normalize_url(url: str) -> str:
+    url = (url or "").strip()
+    if url.startswith("//"):
+        return "https:" + url
+    if url.startswith("http://"):
+        return "https://" + url[len("http://"):]
+    return url
+
+
+def norm_name(name: str) -> str:
+    return re.sub(r"[\s·：:（）()\-—《》「」【】!！?？/、，,。.\"'“”]", "", name).lower()
+
+
+def classify(name: str, labels: list[str] | None = None) -> str:
+    for label in labels or []:
+        if label in CATEGORY_BY_LABEL:
+            return CATEGORY_BY_LABEL[label]
+    label_text = " ".join(labels or [])
+    if any(k in label_text for k in ["Bonly", "同人"]):
         return "同人"
-    if any(k in name for k in ["动画", "小剧场", "寻光计划", "胶囊计划"]):
+    if any(k in label_text for k in GAME_WORDS + ["王者荣耀", "原神", "无畏契约", "英雄联盟", "金铲铲", "小小英雄", "游戏道具"]):
+        return "游戏"
+    if any(k in name for k in ["Bonly", "同人"]):
+        return "同人"
+    if any(k in name for k in ["动画", "小剧场", "寻光计划", "胶囊计划", "番剧"]):
         return "动画"
     if any(k in name for k in ["好片", "电影", "影视"]):
         return "影视"
-    if any(k in name for k in ["Live", "音乐", "歌"]):
+    if any(k in name for k in ["Live", "音乐", "歌", "翻唱"]):
         return "音乐"
     if any(k in name for k in ["画师", "画"]):
         return "绘画"
@@ -114,16 +160,14 @@ def classify(name: str) -> str:
         return "生活"
     if any(k in name for k in ["AI", "航展", "智行", "汽车", "科技"]):
         return "科技"
-    if any(k in name for k in ["王者", "第五人格", "蛋仔", "鸣潮", "明日方舟", "洛克王国", "碧蓝航线", "暖暖",
-                                "少女前线", "白银之城", "星布谷地", "山海奇旅", "命运扳机", "异人之下",
-                                "弧光猎人", "CS", "闪耀吧", "三谋", "物华弥新", "阴阳师", "游戏", "IVL", "赛事"]):
+    if any(k in name for k in GAME_WORDS):
         return "游戏"
     return "综合"
 
 
-def infer_eligibility(name: str, desc: str, category: str) -> str:
+def infer_eligibility(name: str, desc: str) -> str:
     text = f"{name} {desc}"
-    if any(k in text for k in ["投稿", "激励", "创作", "大赛", "种草", "同人", "Bonly", "only", "征集"]):
+    if any(k in text for k in ["投稿", "激励", "创作", "大赛", "种草", "同人", "Bonly", "only", "征集", "征稿", "二创"]):
         return "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准"
     if "直播" in text:
         return "按官方活动页参与直播或投稿，规则以页面为准"
@@ -134,88 +178,90 @@ def infer_eligibility(name: str, desc: str, category: str) -> str:
     return "按官方活动页规则参与，具体条件与奖励以页面为准"
 
 
-def build() -> list[dict]:
-    now = datetime.now(CST)
-    today = now.date()
-    raw = fetch_all()
-    active = []
-    for x in raw:
-        try:
-            stime = int(x.get("stime") or 0)
-            etime = int(x.get("etime") or 0)
-        except (TypeError, ValueError):
-            continue
-        if stime <= now.timestamp() <= etime and x.get("state") == 1:
-            active.append(x)
+def make_row(name: str, url: str, etime: int, labels: list[str] | None, desc: str, now_dt: datetime, api_id: int | None = None) -> dict | None:
+    if not name or not url:
+        return None
+    end_dt = datetime.fromtimestamp(etime, CST)
+    days_left = (end_dt.date() - now_dt.date()).days
+    long_term = end_dt.year >= 2029
+    if long_term:
+        priority = "1"
+    elif days_left <= 14:
+        priority = "3"
+    elif days_left <= 45:
+        priority = "2"
+    else:
+        priority = "1"
+    label_text = " / ".join((labels or [])[:5])
+    notes = desc.strip() if desc else ""
+    if label_text:
+        notes = (notes + "；" if notes else "") + "官方有奖活动标签：" + label_text
+    if not notes:
+        notes = "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
+    if long_term:
+        notes += "；长期活动页，截止日期可能为占位值"
+    row = {
+        "name": name.strip(),
+        "category": classify(name, labels),
+        "end_date": end_dt.strftime("%Y-%m-%d"),
+        "url": normalize_url(url),
+        "eligibility": infer_eligibility(name, desc),
+        "priority": priority,
+        "notes": notes,
+    }
+    if api_id in OVERRIDES:
+        row.update(OVERRIDES[api_id])
+    return row
 
-    # 同名重复入口去重：优先保留有 desc、截止更晚的条目
-    dedup: dict[str, dict] = {}
-    for x in active:
-        key = (x.get("name") or "").strip()
-        old = dedup.get(key)
-        if old is None:
-            dedup[key] = x
-        else:
-            score_new = (bool(x.get("desc")), int(x.get("etime") or 0))
-            score_old = (bool(old.get("desc")), int(old.get("etime") or 0))
-            if score_new > score_old:
-                # 保留原有 desc（若有）
-                if not x.get("desc") and old.get("desc"):
-                    x["desc"] = old["desc"]
-                dedup[key] = x
-            elif not old.get("desc") and x.get("desc"):
-                old["desc"] = x["desc"]
+
+def build() -> list[dict]:
+    now_dt = datetime.now(CST)
+    now_ts = now_dt.timestamp()
 
     rows: list[dict] = []
-    for x in dedup.values():
-        name = (x.get("name") or "").strip()
-        if not name:
-            continue
-        end_dt = datetime.fromtimestamp(int(x["etime"]), CST)
-        end_date = end_dt.strftime("%Y-%m-%d")
-        category = classify(name)
-        desc = (x.get("desc") or "").strip()
-        url = (x.get("pc_url") or x.get("h5_url") or "").strip()
-        if url.startswith("//"):
-            url = "https:" + url
-        elif url.startswith("http://"):
-            url = "https://" + url[len("http://"):]
-        if not url:
-            continue
-        days_left = (end_dt.date() - today).days
-        long_term = end_dt.year >= 2029
-        if long_term:
-            priority = "1"
-        elif days_left <= 14:
-            priority = "3"
-        elif days_left <= 45:
-            priority = "2"
-        else:
-            priority = "1"
-        notes = desc or "官方活动列表收录的进行中活动，规则与奖励以活动页为准"
-        if long_term:
-            notes += "；长期活动页，截止日期可能为占位值"
-        row = {
-            "name": name,
-            "category": category,
-            "end_date": end_date,
-            "url": url,
-            "eligibility": infer_eligibility(name, desc, category),
-            "priority": priority,
-            "notes": notes,
-        }
-        if x.get("id") in OVERRIDES:
-            row.update(OVERRIDES[x["id"]])
-        rows.append(row)
+    names_norm: list[str] = []
 
-    names = {r["name"] for r in rows}
-    for extra in CURATED_EXTRAS:
-        if extra["name"] not in names:
-            rows.append(dict(extra))
+    # 主数据源：官方「有奖活动」
+    for x in fetch_hot():
+        try:
+            stime, etime = int(x["stime"]), int(x["etime"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not (stime <= now_ts <= etime):
+            continue
+        row = make_row(x.get("name", ""), x.get("act_url", ""), etime, x.get("hot_labels"), x.get("desc", ""), now_dt)
+        if row:
+            rows.append(row)
+            names_norm.append(norm_name(row["name"]))
+
+    # 补充数据源：官方活动列表，补充有奖活动页未收录的长期或专题活动
+    for x in fetch_page_list():
+        try:
+            stime, etime = int(x.get("stime") or 0), int(x.get("etime") or 0)
+        except (TypeError, ValueError):
+            continue
+        if x.get("state") != 1 or not (stime <= now_ts <= etime):
+            continue
+        name = (x.get("name") or "").strip()
+        nn = norm_name(name)
+        if any(nn == existing or (len(nn) >= 6 and (nn in existing or existing in nn)) for existing in names_norm):
+            continue
+        row = make_row(name, x.get("pc_url") or x.get("h5_url"), etime, x.get("hot_labels"), x.get("desc", ""), now_dt, x.get("id"))
+        if row:
+            rows.append(row)
+            names_norm.append(nn)
+
+    # 同名去重：保留截止更晚的条目
+    dedup: dict[str, dict] = {}
+    for row in rows:
+        key = row["name"]
+        old = dedup.get(key)
+        if old is None or row["end_date"] > old["end_date"]:
+            dedup[key] = row
 
     order = {"3": 0, "2": 1, "1": 2}
-    rows.sort(key=lambda r: (order.get(str(r["priority"]), 9), r["end_date"], r["name"]))
-    return rows
+    result = sorted(dedup.values(), key=lambda r: (order.get(str(r["priority"]), 9), r["end_date"], r["name"]))
+    return result
 
 
 def write_outputs(rows: list[dict], today: str) -> None:
@@ -249,8 +295,6 @@ def main() -> int:
     cats = Counter(r["category"] for r in rows)
     print(f"已更新 {len(rows)} 个进行中活动（{now.strftime('%Y-%m-%d %H:%M')}）")
     print("分类：" + " / ".join(f"{k} {v}" for k, v in cats.most_common()))
-    for r in rows:
-        print(f"[{r['priority']}] {r['end_date']} {r['category']} | {r['name']}")
     return 0
 
 

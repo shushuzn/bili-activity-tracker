@@ -4,7 +4,7 @@
 
 **在线看板：https://shushuzn.github.io/bili-activity-tracker/**
 
-看板收录当前进行中的官方有奖活动，支持状态筛选（即将截止 / 进行中 / 长期活动）、领域筛选、关键词搜索、优先级/截止时间排序、倒计时提醒，以及一键导出 `.ics` 截止日历。
+看板收录 B 站官方「有奖活动」页面及活动列表中的当前进行中活动（约 220 个），支持状态筛选（即将截止 / 进行中 / 长期活动）、领域筛选、关键词搜索、优先级/截止时间排序、分批加载、倒计时提醒，以及一键导出 `.ics` 截止日历。
 
 ## 定位
 
@@ -31,7 +31,7 @@ bili-activity-tracker/
 python3 refresh_activities.py
 ```
 
-脚本只读取公开的 `activity/page/list` 接口，将进行中活动去重、分类、按截止时间计算优先级，并同步更新 `activities.csv`、`data/activities.json` 和 `index.html`。
+脚本读取两个官方公开接口：主数据源为「有奖活动」`activity_components/video_activity/hot_activity`，补充数据源为「活动列表」`x/activity/page/list`；随后进行去重、分类、按截止时间计算优先级，并同步更新 `activities.csv`、`data/activities.json` 和 `index.html`。
 
 仓库已配置 `.github/workflows/refresh.yml`：每天北京时间 00:30 自动刷新并提交数据，也可在 GitHub Actions 页面手动触发 `workflow_dispatch`。
 
