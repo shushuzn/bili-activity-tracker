@@ -471,6 +471,9 @@
     .tag.p3 { background: #fff1e6; color: #d96b00; }
     .tag.p2 { background: #eef4ff; color: #3a6fd8; }
     .tag.p1 { background: #f1f2f4; color: #6b7078; }
+    .tag.reward { background: linear-gradient(135deg, #fff7df, #fff1c9); color: #9a6a00; border: 1px solid #ffe8ae; }
+    .tag.reward.flow { background: linear-gradient(135deg, #eefaff, #e2f6ff); color: #007aa5; border-color: #c8ecfb; }
+    .tag.reward.other { background: #f5f0ff; color: #6b4fd8; border-color: #e5dbff; }
     .card h2 {
       margin: 0;
       font-size: 19px;
@@ -851,6 +854,7 @@
       <label class="sort">排序
         <select id="sort">
           <option value="priority">优先级优先</option>
+          <option value="reward">收益信号优先</option>
           <option value="deadline">截止时间最近</option>
         </select>
       </label>
@@ -1119,7 +1123,7 @@
     const PAGE_SIZE = 24;
 const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: PAGE_SIZE };
     const VALID_STATUS = new Set(['all', 'REMIND', 'ACTIVE', 'LONG', 'EXPIRED', 'PLAN']);
-    const VALID_SORT = new Set(['priority', 'deadline']);
+    const VALID_SORT = new Set(['priority', 'reward', 'deadline']);
     const VALID_CATS = new Set(activities.map(a => a.category));
     const PLAN_KEY = 'bili-activity-plan-v1';
     function activityKey(a) { return a.url + '|' + a.name; }
@@ -1189,6 +1193,20 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
       const cls = p === '3' ? 'p3' : p === '2' ? 'p2' : 'p1';
       return `<span class="tag ${cls}">优先级 ${esc(p)}</span>`;
     }
+    function rewardSignals(a) {
+      const text = (a.name + ' ' + a.notes).replace(/\s+/g, ' ');
+      const out = [];
+      if (/奖金|现金|瓜分|万元|万奖金|百万|激励金|稿费|稿酬|奖池/.test(text)) out.push(['money', '奖金/现金']);
+      if (/流量扶持|流量激励|流量/.test(text)) out.push(['flow', '流量扶持']);
+      if (/周边|礼物|礼包|装扮|道具|定制|星声/.test(text)) out.push(['other', '周边/道具']);
+      return out;
+    }
+    function rewardScore(a) {
+      return rewardSignals(a).reduce((sum, [kind]) => sum + (kind === 'money' ? 3 : 1), 0);
+    }
+    function rewardTags(a) {
+      return rewardSignals(a).map(([kind, label]) => `<span class="tag reward ${kind}" title="根据官方活动文案提取，具体奖励以活动页为准">${label}</span>`).join('');
+    }
 
     function renderChips() {
       const all = activities.map(a => ({...a, st: statusOf(a)}));
@@ -1252,7 +1270,7 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
       syncChipStates();
       syncURL();
       document.getElementById('today').textContent = todayStr() + ' 星期' + '日一二三四五六'[new Date().getDay()];
-      const enriched = activities.map(a => ({...a, st: statusOf(a), left: daysBetween(todayStr(), a.end_date)}));
+      const enriched = activities.map(a => ({...a, st: statusOf(a), left: daysBetween(todayStr(), a.end_date), rw: rewardScore(a)}));
       const stats = {
         total: enriched.length,
         ACTIVE: enriched.filter(a => a.st === 'ACTIVE').length,
@@ -1279,6 +1297,8 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
       });
       if (state.sort === 'deadline') {
         items.sort((a, b) => a.left - b.left || Number(b.priority) - Number(a.priority));
+      } else if (state.sort === 'reward') {
+        items.sort((a, b) => b.rw - a.rw || Number(b.priority) - Number(a.priority) || a.left - b.left);
       } else {
         items.sort((a, b) => Number(b.priority) - Number(a.priority) || a.left - b.left);
       }
@@ -1315,6 +1335,7 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
               <div class="tags">
                 <span class="tag cat">${esc(a.category)}</span>
                 ${priorityTag(a.priority)}
+                ${rewardTags(a)}
               </div>
               <h2>${esc(a.name)}</h2>
             </div>
