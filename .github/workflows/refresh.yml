@@ -1,0 +1,37 @@
+name: Refresh activities
+
+on:
+  schedule:
+    # 每天 00:30（北京时间）
+    - cron: "30 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh public activity data
+        run: python refresh_activities.py
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- activities.csv data/activities.json index.html; then
+            echo "No activity changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add activities.csv data/activities.json index.html
+          git commit -m "Auto refresh activity data"
+          git push

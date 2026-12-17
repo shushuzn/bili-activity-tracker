@@ -176,6 +176,10 @@ def build() -> list[dict]:
         category = classify(name)
         desc = (x.get("desc") or "").strip()
         url = (x.get("pc_url") or x.get("h5_url") or "").strip()
+        if url.startswith("//"):
+            url = "https:" + url
+        elif url.startswith("http://"):
+            url = "https://" + url[len("http://"):]
         if not url:
             continue
         days_left = (end_dt.date() - today).days
