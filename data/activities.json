@@ -1,0 +1,20 @@
+[
+  {
+    "name": "示例：AI 创作征稿",
+    "category": "AI 创作",
+    "end_date": "2026-12-31",
+    "url": "https://www.bilibili.com/",
+    "eligibility": "原创视频投稿",
+    "priority": "3",
+    "notes": "填写官方活动链接和要求"
+  },
+  {
+    "name": "示例：知识区专栏活动",
+    "category": "知识",
+    "end_date": "2027-01-15",
+    "url": "https://www.bilibili.com/",
+    "eligibility": "原创专栏投稿",
+    "priority": "2",
+    "notes": "填写官方活动链接和要求"
+  }
+]
