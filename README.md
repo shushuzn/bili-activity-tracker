@@ -4,7 +4,7 @@
 
 **在线看板：https://shushuzn.github.io/bili-activity-tracker/**
 
-看板收录当前进行中的官方征稿活动，支持状态筛选、关键词搜索、优先级/截止时间排序和倒计时提醒。
+看板收录当前进行中的官方有奖活动（约 48 个），支持状态筛选、领域筛选、关键词搜索、优先级/截止时间排序和倒计时提醒。
 
 ## 定位
 
@@ -16,6 +16,7 @@
 bili-activity-tracker/
 ├── index.html              # GitHub Pages 看板（内联活动数据）
 ├── data/activities.json    # 活动数据 JSON 备份
+├── refresh_activities.py   # 从 B 站官方公开活动列表刷新数据
 ├── README.md
 ├── activities.example.csv
 ├── activities.csv
@@ -24,14 +25,21 @@ bili-activity-tracker/
 
 ## 使用
 
-1. 把官方活动信息录入 `activities.csv`，或从官方公告复制到表格。
-2. 运行：
+### 自动刷新官方活动
+
+```bash
+python3 refresh_activities.py
+```
+
+脚本只读取公开的 `activity/page/list` 接口，将进行中活动去重、分类、按截止时间计算优先级，并同步更新 `activities.csv`、`data/activities.json` 和 `index.html`。
+
+### 本地终端提醒
 
 ```bash
 python3 track_activities.py
 ```
 
-3. 终端会输出：剩余天数、截止时间、优先级、提醒状态；到期前 7 天内标记为 `REMIND`。
+终端会输出：剩余天数、截止时间、优先级、提醒状态；到期前 7 天内标记为 `REMIND`。
 
 ## 合规边界
 

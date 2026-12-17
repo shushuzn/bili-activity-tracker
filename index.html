@@ -231,6 +231,31 @@
       font-size: 12px;
       opacity: .65;
     }
+    .cat-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin: -10px 0 20px;
+    }
+    .cat-chip {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      transition: background .15s, color .15s;
+    }
+    .cat-chip .count { margin-left: 4px; font-size: 11px; opacity: .6; }
+    .cat-chip.active {
+      background: var(--pink-soft);
+      color: #d94f7d;
+      font-weight: 700;
+    }
+    @media (hover: hover) {
+      .cat-chip:hover { background: #eceef0; color: var(--ink); }
+      .cat-chip.active:hover { background: var(--pink-soft); color: #d94f7d; }
+    }
 
     .grid {
       display: grid;
@@ -488,6 +513,17 @@
         scrollbar-width: none;
       }
       .chips::-webkit-scrollbar { display: none; }
+      .cat-chips {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 2px;
+        margin: -4px -12px 14px;
+        padding: 2px 12px 4px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .cat-chips::-webkit-scrollbar { display: none; }
+      .cat-chip { flex: none; min-height: 34px; }
       .chip { flex: none; padding: 8px 14px; min-height: 38px; }
       .grid { gap: 12px; }
       .card { padding: 16px 16px 14px; gap: 12px; border-radius: 16px; }
@@ -563,6 +599,7 @@
     </section>
 
     <section class="chips" id="chips" aria-label="状态筛选"></section>
+    <section class="cat-chips" id="catChips" aria-label="领域筛选"></section>
 
     <section class="grid" id="grid" aria-live="polite"></section>
 
@@ -585,15 +622,59 @@
 
   <script>
     const activities = [
+      {"name":"2026年工房人气画师认证","category":"绘画","end_date":"2026-12-20","url":"https://www.bilibili.com/blackboard/era/cIM2sXjMO0KTEENu.html","eligibility":"按官方活动页完成画师认证报名，要求以页面为准","priority":"3","notes":"工房人气画师小闪电认证报名开启啦~"},
+      {"name":"阴阳师枷岛之章·命局无归创作激励活动","category":"游戏","end_date":"2026-12-22","url":"https://www.bilibili.com/blackboard/era/aWZtJBOaQ0wnHi3D.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"明日方舟双狼Bonly同人会","category":"同人","end_date":"2026-12-25","url":"https://www.bilibili.com/blackboard/era/nXVCujniiJrpeNEo.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"德克萨斯×拉普兰德"},
       {"name":"王者荣耀12月UP主激励计划","category":"游戏","end_date":"2026-12-28","url":"https://link.bilibili.com/p/eden/news?mid=481955831#/newsdetail?id=5243","eligibility":"首次公开原创视频；≥15秒；选择 #王者荣耀UP主激励计划 话题并加【王者荣耀】标签","priority":"3","notes":"瓜分赛道可叠加；定向赛道每人仅取最高奖；已领其他活动奖励或商单稿件不参与评选"},
-      {"name":"我在王者搞科研","category":"游戏","end_date":"2027-01-15","url":"https://link.bilibili.com/p/eden/news?mid=481955831#/newsdetail?id=5243","eligibility":"首次公开原创视频；≥15秒；选择 #我在王者搞科研 话题并加【王者荣耀】标签","priority":"2","notes":"定向创作赛道；评选最低播放量需达标1万；数据统计至2027-01-15 23:59"},
+      {"name":"【百威】Live现场同频共振","category":"音乐","end_date":"2026-12-30","url":"https://www.bilibili.com/blackboard/era/8JrGYyQFYFM0Khcg.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"洛克王国S5创作激励计划","category":"游戏","end_date":"2026-12-30","url":"https://www.bilibili.com/blackboard/era/6BP9FC25SOPJrg9A.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"2026喜灰Bonly同人创作赛","category":"同人","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/p5m5QeZiRzBJHSyp.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"Bonly魔法少女的秋日余白","category":"同人","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/NPKWRnr6MUQ5T462.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
       {"name":"CS2赛事三重奏征稿","category":"游戏","end_date":"2026-12-31","url":"https://link.bilibili.com/p/eden/news?native.theme=1&native_theme=1#/newsdetail?id=5216","eligibility":"首次公开原创CS/CS2主题视频；≥15秒；投稿时关联 #CS2# 或 #CS：GO# 及对应赛事话题","priority":"3","notes":"奖池含爆款瓜分、持续更新、新人创作、赛事主题、明星选手、系列栏目、AI剧场；商单稿件不参与结算"},
-      {"name":"新年晚会哔看企划-跨年篇","category":"娱乐","end_date":"2027-01-15","url":"https://www.bilibili.com/opus/1281674217491791878","eligibility":"2026-2027各地跨年晚会主题二创；投稿至娱乐区；≥30秒；添加 #新年晚会哔看企划 话题","priority":"2","notes":"单项奖 TOP1 1000元、TOP2 800元、TOP3 600元、TOP4-5 300元；宝藏安利奖需播放量≥1万并瓜分2000元"}
+      {"name":"CS道具工坊投稿大赛","category":"游戏","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/QC3n3L423fyiZdUd.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"录制CS2顶尖道具，分享到B站赢高价值外设！"},
+      {"name":"Lovelive15周年Bonly应援活动","category":"同人","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/OwgbyVyBQXXtetFS.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"bilibilionly7-8月创作活动","category":"同人","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/lXswQAu5lxME4Rij.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"带上OC赢奖金"},
+      {"name":"上B站玩HYROX","category":"生活","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/chFSGRypxUtDHcm0.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"动画-12月动画种草激励（种草30.0）","category":"动画","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/1kO2OlzPApGa4hXG.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"投稿安利动画，解锁现金好礼！"},
+      {"name":"流萤Bonly萤火企划","category":"同人","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/fAg5fqE3SC2YjW5h.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"绽放在终竟的明天"},
+      {"name":"物华弥新创作者激励计划","category":"游戏","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/nBMAZ66ahuaxj7mK.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"第八届寻光计划小宇宙奖","category":"动画","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/wa56glhYw86zKrSr.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"总奖金百万！原创动画短片大赛征稿中"},
+      {"name":"蛋仔派对12月创作激励计划","category":"游戏","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/8IBmQKxTZH0WoOKa.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"投稿开播，32万奖励等你瓜分"},
+      {"name":"鸣潮3.7版本创作激励计划","category":"游戏","end_date":"2026-12-31","url":"https://www.bilibili.com/blackboard/era/a3vbnLHDUamQSSFr.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"3","notes":"投稿直播瓜分奖金和星声"},
+      {"name":"山海奇旅兜风测试激励计划","category":"游戏","end_date":"2027-01-03","url":"https://www.bilibili.com/blackboard/era/7Sa8fS4SPqbDx2QU.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"第五人格S46创作者激励活动","category":"游戏","end_date":"2027-01-08","url":"https://www.bilibili.com/blackboard/era/rg2NKzQ4Ot7huUaq.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"命运扳机双生测试现已开启","category":"游戏","end_date":"2027-01-14","url":"https://live.bilibili.com/blackboard/era/YpiVU3MQZoKmiK5V.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"新年晚会哔看企划-跨年篇","category":"娱乐","end_date":"2027-01-15","url":"https://www.bilibili.com/opus/1281674217491791878","eligibility":"2026-2027各地跨年晚会主题二创；投稿至娱乐区；≥30秒；添加 #新年晚会哔看企划 话题","priority":"2","notes":"单项奖 TOP1 1000元、TOP2 800元、TOP3 600元、TOP4-5 300元；宝藏安利奖需播放量≥1万并瓜分2000元"},
+      {"name":"王者荣耀12月UP激励计划-科研","category":"游戏","end_date":"2027-01-15","url":"https://www.bilibili.com/blackboard/era/Ww4g3okgUVOgoZ7h.html","eligibility":"首次公开原创视频；≥15秒；选择 #我在王者搞科研 话题并加【王者荣耀】标签","priority":"2","notes":"定向创作赛道；评选最低播放量需达标1万；数据统计至2027-01-15 23:59"},
+      {"name":"UP！小剧场 金电视奖","category":"动画","end_date":"2027-01-17","url":"https://www.bilibili.com/blackboard/era/BqwAeTt9jZrztt8E.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"星布谷地创想星计划","category":"游戏","end_date":"2027-01-19","url":"https://www.bilibili.com/blackboard/era/Hv1j0xNWKBYtkAYS.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"弧光猎人同频测试激励计划","category":"游戏","end_date":"2027-01-24","url":"https://www.bilibili.com/blackboard/era/Ce6aFj1zv5tnMBpk.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"参与活动赢万元奖金"},
+      {"name":"大众AI智行大赛","category":"科技","end_date":"2027-01-25","url":"https://www.bilibili.com/blackboard/era/3WI17gFNY453OJmx.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"无限暖暖创作激励活动","category":"游戏","end_date":"2027-01-25","url":"https://www.bilibili.com/blackboard/era/U1r2NYHhPK9NN2PO.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"白银之城公测创作激励计划","category":"游戏","end_date":"2027-01-25","url":"https://www.bilibili.com/blackboard/era/TGjiYcA2yBwTfQM2.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"投稿&开播双赛道，瓜分豪华奖金！"},
+      {"name":"少女前线2：追放三周年创作者激励计划","category":"游戏","end_date":"2027-01-26","url":"https://www.bilibili.com/blackboard/era/InBz39p4BYcKlRtm.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"异人之下游戏UP主激励计划","category":"游戏","end_date":"2027-01-27","url":"https://www.bilibili.com/blackboard/era/5dZVpIO94fSVn6tn.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"2","notes":"看直播视频领一万金鳞币，创作瓜分百万奖金！"},
+      {"name":"2026珠海航展","category":"科技","end_date":"2027-01-31","url":"https://live.bilibili.com/blackboard/era/Auxxua16jNmBLa9w.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"「薄肌」俱乐部","category":"生活","end_date":"2027-01-31","url":"https://www.bilibili.com/blackboard/era/BqJDqcJ7DyUBZhAj.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"年度好音乐现场大赏","category":"音乐","end_date":"2027-01-31","url":"//www.bilibili.com/blackboard/activity-CIqbHnl2OI.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"2","notes":"好的音乐现场尽在【年度好音乐现场大赏】"},
+      {"name":"第五人格2026IVL秋季赛","category":"游戏","end_date":"2027-02-28","url":"https://www.bilibili.com/blackboard/era/InAT2Fa7Ni9mZozG.html","eligibility":"按官方活动页参与赛事相关活动，规则以页面为准","priority":"1","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"王者万象棋S2创作激励","category":"游戏","end_date":"2027-03-01","url":"https://www.bilibili.com/blackboard/era/FoUP2cOL1eT56pbo.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"B站好片有奖种草","category":"影视","end_date":"2027-03-31","url":"https://www.bilibili.com/blackboard/era/N5GAqrUnSdiLXLLm.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"发电不免费，收益无上限！"},
+      {"name":"碧蓝航线9周年生日快乐","category":"游戏","end_date":"2027-05-15","url":"https://www.bilibili.com/blackboard/era/OO0NJTgtcp9S0gDV.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"1","notes":"碧蓝航线9周年生日快乐"},
+      {"name":"哔哩哔哩快乐奖学金页面","category":"综合","end_date":"2028-08-31","url":"//www.bilibili.com/blackboard/activity-iax2i4BkkP.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"1","notes":"上B站，发“哈哈哈”！"},
+      {"name":"闪耀吧噜咪创作者激励计划","category":"游戏","end_date":"2028-12-31","url":"https://www.bilibili.com/blackboard/era/VdeI1uCihMICAlxI.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准"},
+      {"name":"今日电影盲盒","category":"影视","end_date":"2029-06-01","url":"//www.bilibili.com/blackboard/bilibilimovie-blindbox-web.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"1","notes":"官方活动列表收录的进行中活动，规则与奖励以活动页为准；长期活动页，截止日期可能为占位值"},
+      {"name":"bilibili胶囊计划","category":"动画","end_date":"2030-12-31","url":"https://www.bilibili.com/blackboard/era/bJWVOX7IKagv4IbS.html","eligibility":"按官方活动页规则参与，具体条件与奖励以页面为准","priority":"1","notes":"原创动画短片集；长期活动页，截止日期可能为占位值"},
+      {"name":"三谋×游戏区创作者激励计划","category":"游戏","end_date":"2035-05-22","url":"https://www.bilibili.com/blackboard/era/pmTsLMHng1NoHWOf.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"},
+      {"name":"三谋×时尚区创作者激励计划","category":"游戏","end_date":"2035-06-28","url":"https://www.bilibili.com/blackboard/era/7WwY1TICHfz7fe97.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"},
+      {"name":"三谋×知识区创作者激励计划","category":"游戏","end_date":"2035-06-28","url":"https://www.bilibili.com/blackboard/era/7RiXoqFnQu4b27Bb.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"},
+      {"name":"三谋×鬼畜区创作者激励计划","category":"游戏","end_date":"2035-06-28","url":"https://www.bilibili.com/blackboard/era/am59IkSCjRf8c4YJ.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"},
+      {"name":"三谋周年庆创作者激励计划","category":"游戏","end_date":"2035-06-28","url":"https://www.bilibili.com/blackboard/era/RC98R6141aBTdhhi.html","eligibility":"按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准","priority":"1","notes":"直播&视频双赛道，赢取丰厚奖金！；长期活动页，截止日期可能为占位值"}
     ];
 
     const REMIND_DAYS = 7;
     const WINDOW_DAYS = 60;
-    const state = { status: 'all', q: '', sort: 'priority' };
+    const state = { status: 'all', category: 'all', q: '', sort: 'priority' };
 
     const pad = n => String(n).padStart(2, '0');
     function todayStr() {
@@ -645,6 +726,20 @@
           render();
         });
       });
+
+      const catCount = {};
+      activities.forEach(a => { catCount[a.category] = (catCount[a.category] || 0) + 1; });
+      const cats = Object.entries(catCount).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'));
+      const catDefs = [['all', '全部领域', all.length], ...cats.map(([k, v]) => [k, k, v])];
+      document.getElementById('catChips').innerHTML = catDefs
+        .map(([key, label, n]) => `<button class="cat-chip ${state.category === key ? 'active' : ''}" data-cat="${esc(key)}">${esc(label)}<span class="count">${n}</span></button>`)
+        .join('');
+      document.querySelectorAll('.cat-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          render();
+        });
+      });
     }
 
     function render() {
@@ -664,6 +759,7 @@
       const q = state.q.trim().toLowerCase();
       let items = enriched.filter(a => {
         if (state.status !== 'all' && a.st !== state.status) return false;
+        if (state.category !== 'all' && a.category !== state.category) return false;
         if (!q) return true;
         return [a.name, a.category, a.eligibility, a.notes].some(v => String(v).toLowerCase().includes(q));
       });
@@ -681,7 +777,7 @@
       grid.innerHTML = items.map(a => {
         const totalWindow = Math.max(WINDOW_DAYS, daysBetween(todayStr(), a.end_date) + 1);
         const pct = a.st === 'EXPIRED' ? 0 : Math.max(4, Math.min(100, Math.round(((a.left + 1) / totalWindow) * 100)));
-        const leftText = a.st === 'EXPIRED' ? `已截止 ${Math.abs(a.left)} 天` : `还有 ${a.left} 天`;
+        const leftText = a.st === 'EXPIRED' ? `已截止 ${Math.abs(a.left)} 天` : (a.left > 365 ? '长期活动' : `还有 ${a.left} 天`);
         return `
         <article class="card ${a.st}">
           <div class="card-top">
