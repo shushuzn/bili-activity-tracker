@@ -32,7 +32,7 @@ HEADERS = {
     "Referer": "https://www.bilibili.com/blackboard/era/reward-activity-list-page.html",
 }
 FIELDS = ["name", "category", "end_date", "url", "eligibility", "priority", "notes", "reward_type", "reward_summary", "reward_verified_at"]
-REWARD_TYPES = {"cash", "mixed", "goods", "flow", "other"}
+REWARD_TYPES = {"cash", "mixed", "goods", "flow", "other", "unknown"}
 
 # 已人工核对过的活动：用更准确的规则描述覆盖接口摘要
 OVERRIDES = {

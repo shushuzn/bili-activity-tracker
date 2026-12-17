@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-17",
-  "note": "人工核对台账：按活动页 URL 记录奖励摘要。只有填写了 reward_summary 与 verified_at 的条目，看板才会显示“已核对奖励”。",
+  "note": "人工/页面级核对台账：按活动页 URL 记录奖励摘要。reward_type=unknown 表示已检查活动页但页面仅提供占位金额、图片或动态规则，未获取到可量化奖励；看板会显示“已检查活动页”而非“已核对奖励”。",
   "items": {
     "https://www.bilibili.com/blackboard/era/Q7Rl7b8YPfmvGawe.html": {
       "name": "BLG冠军皮肤设计大赛",
@@ -31,6 +31,1272 @@
       "name": "27届 | bilibili考研季 有奖征稿",
       "reward_type": "cash",
       "reward_summary": "爆款高播奖瓜分 2000 元；潜力无限奖瓜分 2000 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Zo2HhU4G88mkfHyN.html": {
+      "name": "我的魔法觉醒时刻",
+      "reward_type": "cash",
+      "reward_summary": "高级魔法师：瓜分9000元；中级魔法师：瓜分12000元；初级魔法师：瓜分9000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Va3agZ3itPMeTls1.html": {
+      "name": "闪耀优俊少女创作者激励计划第八期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池仅配置了占位标签「闪耀优俊少女奖池」，未填写可提取的金额或奖品信息。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/7BSzEfJjvNqYdsne.html": {
+      "name": "宽适人生",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/VGPTTuLQluznQCnO.html": {
+      "name": "雀魂时间到",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/cIM2sXjMO0KTEENu.html": {
+      "name": "2026年工房人气画师认证",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wgWAgVgnLc5po0Yi.html": {
+      "name": "AI脑洞创作大赛",
+      "reward_type": "cash",
+      "reward_summary": "每周瓜分奖：瓜分70000元；赛道精选奖：瓜分40000元；全民瓜分奖：瓜分20000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ofprOJc9gjkooUUh.html": {
+      "name": "收藏集推荐官",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Vx4X5XWxWTSuEugf.html": {
+      "name": "AI月月抢位赛",
+      "reward_type": "cash",
+      "reward_summary": "瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/9Y6LubLDMKt9IN8m.html": {
+      "name": "凡人岁末同乐大会节目征集",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/QrsiJmBJR2FIdGFe.html": {
+      "name": "鬼畜星探企划第二十八期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/GkqHMdS1BVYCWs8W.html": {
+      "name": "鸣潮3.8版本创作激励计划",
+      "reward_type": "cash",
+      "reward_summary": "瓜分奖1：瓜分20000元（投稿量≥2，总播放量≥10000，总投币数≥100）；瓜分奖2：瓜分20000元（投稿量≥3，总播放量≥50000，总投币数≥500）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/uvCvNIOBi00eDdXl.html": {
+      "name": "崩坏星穹铁道4.7创作者激励计划",
+      "reward_type": "cash",
+      "reward_summary": "热门话题奖：瓜分90000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/MSGH9iZkbdDyTLI1.html": {
+      "name": "阴阳师枷岛之章·命局无归创作激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/eUHRfIbFcJ1vLWJT.html": {
+      "name": "逆水寒表里世界创作激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/bDX9JMoTTz0OX8hE.html": {
+      "name": "明日方舟双狼Bonly同人会",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/vClkp31OSoHc8b8Q.html": {
+      "name": "联通魔方 智能通信自助餐",
+      "reward_type": "cash",
+      "reward_summary": "单视频播放量>300：瓜分100元（单稿播放量＞300）；单视频播放量>1000：瓜分200元（单稿播放量＞1000）；连续投稿3天：瓜分100元（投稿天数≥3）；连续投稿7天：瓜分200元（投稿天数≥7）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/45cT81UTJnHFqqlI.html": {
+      "name": "球3预告共创计划",
+      "reward_type": "cash",
+      "reward_summary": "破译宇航员：瓜分7000元；小破球领剪员：瓜分3000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1261216197338202148": {
+      "name": "神仙剪刀手13.0",
+      "reward_type": "cash",
+      "reward_summary": "周周评优奖单稿 300 贝壳（每周 12 条）；周播放≥5000 瓜分 3000 贝壳，周投稿 2/4/6/10 条分档再瓜分 1500/1000/1000/1000 贝壳。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/K8CIXZ1CrhPDMrQa.html": {
+      "name": "联名2AIMV大赛",
+      "reward_type": "mixed",
+      "reward_summary": "共 7 档奖励，单档奖池 1000–1万 元（部分含积分）；代表档位：AIMV大赛最佳自制MV大奖X1 1万元、AIMV大赛趣味视听表达奖X6 6000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Kfslqs9oZE6S2Lvv.html": {
+      "name": "2026影视未来星企划3.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1238232633331154967": {
+      "name": "舌尖真探事务所5.0：寻鲜季",
+      "reward_type": "mixed",
+      "reward_summary": "页面写明参与可瓜分贝壳金和千万专属流量，并有机会获得稿件助推；未公开具体奖金档位。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/9GKPD8dg6S21CJnN.html": {
+      "name": "LoveLive15周年Bonly应援活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖励文案为「有奖征集中」，未公开具体金额或档位，需以页面规则为准。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/N7LAqf93hJ3bNrL5.html": {
+      "name": "【百威】Live现场同频共振",
+      "reward_type": "cash",
+      "reward_summary": "瓜分100元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/l6vAjpLkcPmh3NyZ.html": {
+      "name": "洛克王国S5创作激励计划",
+      "reward_type": "cash",
+      "reward_summary": "评选奖：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/eOMVw0Mi3YFGp72G.html": {
+      "name": "睡个好觉",
+      "reward_type": "cash",
+      "reward_summary": "一起瓜分奖：瓜分5000元（投稿量≥5，单稿播放量≥200）；一起瓜分奖2：瓜分5000元（单稿播放量≥100000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/FJiktVPBt5XhkQ8t.html?auto_media_playback=1": {
+      "name": "2026创作星引力",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/dGM9qyXjLvRuR2Z5.html": {
+      "name": "2026十二月动画种草激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/p5m5QeZiRzBJHSyp.html": {
+      "name": "2026喜灰Bonly同人创作赛",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖励文案为「有奖征集中」，未公开具体金额或档位，需以页面规则为准。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/RAUAWNnVncy4mBpV.html": {
+      "name": "2026宝藏岗位寻找计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/WdvXzTGtcXzuGuQg.html": {
+      "name": "2026英雄联盟年终盘点",
+      "reward_type": "cash",
+      "reward_summary": "共 5 档奖励，单档奖池 2000–6200 元；代表档位：2026英雄联盟年终总结-TOP 6200元、海斗人品局-TOP15评选 5600元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/KdM98Vcn9mIuu9Ql.html": {
+      "name": "AI鬼畜渲染大赛第二期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/NPKWRnr6MUQ5T462.html": {
+      "name": "Bonly魔法少女的秋日余白",
+      "reward_type": "cash",
+      "reward_summary": "瓜分30000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/dddcSAY62n40Q8Gv.html": {
+      "name": "B站2026烽火世界杯专题激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/J6PCCfTC3qIm9eNW.html": {
+      "name": "CFM新生再见视频激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wYCZ1p57U0tTdL8m.html": {
+      "name": "CODM7周年创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wp8HEoFMlApBEbsB.html": {
+      "name": "CS赛事三重奏",
+      "reward_type": "cash",
+      "reward_summary": "共 11 档奖励，单档奖池 5000–2万 元；代表档位：明星选手定向内容激励 2万元、AI选手魔性剧场奖 1.5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/QC3n3L423fyiZdUd.html": {
+      "name": "CS道具工坊投稿大赛",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/mutKn1cu4keFaK3t.html": {
+      "name": "FinTalk财智新声2.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池条目仅显示「金融行业UP主招募孵化计划」，未见可量化的奖金或奖品说明。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/U7b0kpxivYtd4Meh.html": {
+      "name": "UP动画剧场",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/lXswQAu5lxME4Rij.html": {
+      "name": "bilibilionly7-8月创作活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖励文案为「带上OC投稿赢奖金！」，未公开具体金额或档位，需以页面规则为准。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/yS5rXnBiHvqtPgx1.html?auto_media_playback=1": {
+      "name": "bilibilionly同人征集计划",
+      "reward_type": "cash",
+      "reward_summary": "基础瓜分奖：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/E3yvygVT1KmGyEiG.html": {
+      "name": "bilibili直拍星计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/z5ZKWY79RjzPDZXs.html": {
+      "name": "bilibili翻唱征集计划2.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/8WnEzRx4oprhYzYk.html": {
+      "name": "vibe知识上新啦",
+      "reward_type": "cash",
+      "reward_summary": "爆款奖：瓜分10元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/INMtPxo2lqNpQwz6.html": {
+      "name": "万物皆可商业3.0",
+      "reward_type": "cash",
+      "reward_summary": "商业观察家（10w+粉层）：评选10条优质稿件奖励233元；商业观察家（10w-粉层）：评选10条优质稿件奖励233元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/chFSGRypxUtDHcm0.html": {
+      "name": "上B站玩HYROX",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/uokrboHKULireSsK.html?auto_media_playback=1": {
+      "name": "上B站看赛车6.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Z7kjorZTtA4a7rFa.html": {
+      "name": "世界正在开麦",
+      "reward_type": "cash",
+      "reward_summary": "累计瓜分奖5000：瓜分5000元（单稿播放量＞100）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/fGLymut8tHZESU47.html": {
+      "name": "伍六七官方二创大赛",
+      "reward_type": "cash",
+      "reward_summary": "首席刺客奖：瓜分15000元；千刃奖：瓜分25000元；岛民奖：瓜分20000元；瓜分30000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/1kO2OlzPApGa4hXG.html": {
+      "name": "动画-12月动画种草激励（种草30.0）",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/UCCImQgHcNvChz8z.html": {
+      "name": "哔哩哔哩UP主大动作",
+      "reward_type": "flow",
+      "reward_summary": "活动页奖励说明为「参与投稿获得视频加热机会」，属于流量/曝光类激励，未见现金奖励说明。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/toy/xiaofanjuchang/index.html": {
+      "name": "好好吃饭——UP主下饭小综艺",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/IVEiFFv5UqhMDmCu.html": {
+      "name": "学习副本通关计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/MW6rSQ2DfpYAf7pX.html": {
+      "name": "寻找好拍档 3.0",
+      "reward_type": "cash",
+      "reward_summary": "影像好拍档1：瓜分5000元（单稿播放量＞200000，起始粉丝量）；影像好拍档2：瓜分5000元（单稿播放量＞100000，起始粉丝量）；潜力好拍档：瓜分5000元（单稿播放量＞20000，起始粉丝量）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1253743937739292688": {
+      "name": "料理研究所2.0",
+      "reward_type": "mixed",
+      "reward_summary": "总奖池万元贝壳金：宅家加更奖 1000 元；阶梯奖投稿 3/5/7 条分别瓜分 2000/3000/4000 元（可叠加），另瓜分千万流量。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ayXpM7XFxZ5qrRjF.html": {
+      "name": "星际战甲创作者激励计划1",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/klijSwL43GEnhRo8.html": {
+      "name": "是莲花，也是生活",
+      "reward_type": "cash",
+      "reward_summary": "莲花跑车征稿活动（奖池1 踊跃参与奖）：瓜分15000元（单稿播放量≥100）；莲花跑车征稿活动（奖池2 优质内容奖）：瓜分5000元（总播放量TOP1-10，单稿播放量≥100）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=DXe98jIbDKfe2VUB8kc7Lw&actId=4075483": {
+      "name": "暗区突围12月隆冬欢聚视频激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=QI9frkAWdz8zuG52_5_NGQ&actId=4075505": {
+      "name": "暗区端游12月创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=8idAIYvDdTFQsJXNZBa2dA&actId=4072735": {
+      "name": "植物大战僵尸2新版本激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ZseqY6vnub88R5F5.html": {
+      "name": "法律人专属加油站4.0",
+      "reward_type": "cash",
+      "reward_summary": "瓜分17870元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/v6WtThFAXVYVxh5k.html": {
+      "name": "流萤Bonly萤火企划",
+      "reward_type": "cash",
+      "reward_summary": "基础瓜分奖：瓜分10元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/DGB0KLFiQ268WCTU.html": {
+      "name": "火影忍者手游十一周年",
+      "reward_type": "cash",
+      "reward_summary": "共 14 档奖励，单档奖池 1万–3万 元；代表档位：长视频创作奖 3万元、创意赛道 2.5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/nBMAZ66ahuaxj7mK.html": {
+      "name": "物华弥新创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/sTiQyBEPJqgXaJMl.html": {
+      "name": "玩偶之家",
+      "reward_type": "cash",
+      "reward_summary": "坚持热爱奖：瓜分2000元（投稿量≥3，单稿播放量≥200）；爆款播放奖：瓜分3000元（投稿量≥5，总播放量≥100000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/SRGtpLG83UXMM6At.html": {
+      "name": "瓦次元年末企划",
+      "reward_type": "cash",
+      "reward_summary": "共 9 档奖励，单档奖池 5000–9万 元；代表档位：典藏企划征集 9万元、无畏契约大发明家评选 5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/A6Nuf5ndWVBmTl6m.html": {
+      "name": "社会切片计划4.0",
+      "reward_type": "cash",
+      "reward_summary": "瓜分8880元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wa56glhYw86zKrSr.html": {
+      "name": "第八届寻光计划小宇宙奖",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/5Xml4s1zn3mQdo8r.html": {
+      "name": "结伴同游 向新而行",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wYoNqYCt0wdRo49F.html?auto_media_playback=1": {
+      "name": "艺术灵感补完计划3.0",
+      "reward_type": "cash",
+      "reward_summary": "灵感创作奖：瓜分1500元；潜能新星奖：瓜分500元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/A8zasnySnhJANJrb.html": {
+      "name": "蛋仔派对12月创作激励计划",
+      "reward_type": "cash",
+      "reward_summary": "优质手书奖：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/v1TG8FjAL3GTdZrN.html": {
+      "name": "请回答这个时代9.0",
+      "reward_type": "cash",
+      "reward_summary": "瓜分17870元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/cWV3DFXRb2kgkPrV.html": {
+      "name": "资讯直通车17.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/iebTFbpfmutGHV13.html": {
+      "name": "超人气同学大赛",
+      "reward_type": "cash",
+      "reward_summary": "十强同学：瓜分50000元；内容单项奖：瓜分12000元；阳光普惠奖：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/m6yGa35KIpwhE0u9.html": {
+      "name": "青年用「财」图鉴10.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池条目仅显示「用商业财经视角读懂世界／深度漫谈财经逻辑」，未见可量化的奖金或奖品说明。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/68sBKsnuL7ThnHmu.html": {
+      "name": "魔兽世界：无限正式上线激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/a3vbnLHDUamQSSFr.html": {
+      "name": "鸣潮3.7版本创作激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://m.bilibili.com/topic-detail?topic_id=1352449": {
+      "name": "GT7中的U9X，现实到底有多强",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1269406468038197255": {
+      "name": "Smoggy入驻B站创作激励",
+      "reward_type": "mixed",
+      "reward_summary": "投稿 ≥1 条且单稿播放 ≥500 瓜分 5000 元贝壳；综合数据 TOP10 额外瓜分 5000 贝壳，另有周边奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/6LONQ6iNFTotKtQl.html?auto_media_playback=1": {
+      "name": "万物皆可思辨",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/O0fCLgIHitLyQAIg.html": {
+      "name": "无畏契约赛事激励企划18.0",
+      "reward_type": "cash",
+      "reward_summary": "共 7 档奖励，单档奖池 5000–5万 元；代表档位：VCT转会期特殊激励奖 5万元、王牌决斗奖 1.5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ye46d8ulZPVy3brJ.html": {
+      "name": "时代透视局",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/aj9WzWksESCarFXm.html": {
+      "name": "星遇企划1.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/S31nDTige3yZSIWE.html": {
+      "name": "AI人生重开剧场",
+      "reward_type": "cash",
+      "reward_summary": "瓜分5000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/pluZE0YmeSWHiRPk.html": {
+      "name": "山海奇旅兜风测试创作激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/7Sa8fS4SPqbDx2QU.html": {
+      "name": "山海奇旅兜风测试激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ZScmVu5kEDO0bf9M.html": {
+      "name": "战双帕弥什创作激励计划-愿你生于明日",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Tpq9QrK3WjunKJ0W.html?auto_media_playback=1": {
+      "name": "永劫无间赛事激励12.0第二期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/JTftFUkFJ6LXtpha.html": {
+      "name": "饥困荒野公测创作者激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ltr0hOeaYSAIHN5x.html": {
+      "name": "大亮平超好屏",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池条目仅显示「玩法不止一面，等你来点评」，未见可量化的奖金或奖品说明。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/JH2hs0JljqGKKFr3.html": {
+      "name": "明日方舟UP主应援计划 – 星星不愿入睡",
+      "reward_type": "cash",
+      "reward_summary": "超新星奖：瓜分30000元（起始粉丝量≤200000，总稿件涨粉量TOP1-15）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/aoXuL5f3fDWnfVQf.html": {
+      "name": "蓝色星原星跃始动UP主激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 10 档奖励，单档奖池 2万–11.3万 元；代表档位：热门创作榜-11w 11.3万元、蓝色星原冒险指南-7w 7万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/SsvRrmu4lZonwGdT.html": {
+      "name": "仰望U9X即将登入GT7",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/xTuEzgZyLf0qe35A.html": {
+      "name": "户外装备测评计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/MwAjHM7sM2eWijlg.html": {
+      "name": "极速之上，再破极速",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/rDkvZkak1RCkcgO0.html": {
+      "name": "燕云十六声12月激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 8 档奖励，单档奖池 5万–6万 元；代表档位：主赛道评选奖 6万元、瓜分1 5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/9Lcho5bWJgfq6MjT.html": {
+      "name": "虚拟之声创作计划2026·第五期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/m3bSbBh17KrjONDh.html": {
+      "name": "因缘精灵补给站",
+      "reward_type": "cash",
+      "reward_summary": "共 6 档奖励，单档奖池 5000–4.5万 元；代表档位：评优 4.5万元、投稿瓜分奖-2 1.5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/4PCz87PivfpP6mey.html": {
+      "name": "崩坏因缘精灵幸福测试创作者激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 8 档奖励，单档奖池 9500–4.95万 元；代表档位：创作热门榜 4.95万元、爆款瓜分奖-1 4.75万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/I6aXSBUjiXUDaPrF.html": {
+      "name": "明日方舟终末地UP主应援计划 – 穿越甚大蘑境与你相逢",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/vNgkp6LDuugmdN7i.html": {
+      "name": "遗忘之海第三赛季创作激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=MW8m5qAZBq0f2Ftik0rQpA&actId=4077042": {
+      "name": "《光·遇》宴会节创作激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/yR0Z0EB9WuekFNIX.html": {
+      "name": "哔哩天下重塑宇宙",
+      "reward_type": "cash",
+      "reward_summary": "宇宙英雄：瓜分9000元；复联成员：瓜分9000元；MCU勇士：瓜分120000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/1TSX7zqqkJSK1Zrk.html": {
+      "name": "空调掀桌子大会",
+      "reward_type": "cash",
+      "reward_summary": "话题参与奖：瓜分10000元（单稿播放量≥100）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/TxHsNeqAmdJQSzm7.html": {
+      "name": "第五人格S46分歧点创作者激励活动",
+      "reward_type": "cash",
+      "reward_summary": "共 12 档奖励，单档奖池 1.5万–10万 元；代表档位：第五人格加页手记 10万元、优秀演绎奖 8万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/rg2NKzQ4Ot7huUaq.html": {
+      "name": "第五人格S46创作者激励活动",
+      "reward_type": "cash",
+      "reward_summary": "共 12 档奖励，单档奖池 1.5万–10万 元；代表档位：第五人格加页手记 10万元、优秀演绎奖 8万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/01PHHM002Rg2HhWy.html": {
+      "name": "超自然行动组激励计划12.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/4u3QvtcA9ZtEVbJp.html": {
+      "name": "2026 bilibili公考季",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/shenghuoxiaoyexin.html": {
+      "name": "vlog生活B面-生活不小野心不大",
+      "reward_type": "cash",
+      "reward_summary": "生活小野心奖：瓜分5000元（投稿量≥1，总播放量≥500）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/wwyjswinter26.html": {
+      "name": "万物研究所·冬日求知季",
+      "reward_type": "cash",
+      "reward_summary": "优质稿件奖：瓜分4500元；科普达人奖：瓜分4000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/MvRSgSuiWG1WGhjk.html": {
+      "name": "逆战未来S4第二期创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/2026AnimeAnnualH5.html": {
+      "name": "2026年度动画巡礼",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=qwDFf2sJ4Z46zndlIUHXHw&actId=4075409": {
+      "name": "二重螺旋汽笛为谁而鸣创作激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/HkCL2f4ObRY6lCQn.html": {
+      "name": "直播区切片大赛5.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/LiDRKFXffN8qcDAY.html": {
+      "name": "镇魂街王者归来公测激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/f6IobYpSoC5skHYH.html": {
+      "name": "绝区零3.4版本UP主激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://live.bilibili.com/blackboard/era/YpiVU3MQZoKmiK5V.html": {
+      "name": "命运扳机双生测试现已开启",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/cTB1mSMn0m0GcETm.html": {
+      "name": "命运扳机双生测试视频激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ZJq6I9sQiiy290IQ.html": {
+      "name": "无限大做你想做，玩个大的 创作者激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 6 档奖励，单档奖池 1万–2.5万 元；代表档位：都市达人奖 2.5万元、单个有效视频播放量≥10000 1.5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/6UMbbIPwBM97HdKq.html": {
+      "name": "推理多重宇宙",
+      "reward_type": "cash",
+      "reward_summary": "平行宇宙优胜奖：瓜分9000元；优质内容入围奖：瓜分5000元；认真推理激励奖：瓜分3000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/P3FfuLNdVMVtfX97.html": {
+      "name": "新年晚会哔看企划-跨年篇",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Ww4g3okgUVOgoZ7h.html": {
+      "name": "王者荣耀12月UP激励计划-科研",
+      "reward_type": "cash",
+      "reward_summary": "共 6 档奖励，单档奖池 1万–1.5万 元；代表档位：单稿播放量≧10万 1.5万元、累计投稿≧5个,累计投稿天数≧5 1万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/yz3LeB8L6bOIBENu.html": {
+      "name": "第五人格2026IVL秋季赛",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Wafg8IaLi1VzVzQ8.html": {
+      "name": "第五人格赛事高光秀第二十期",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/zcEN68HFswKIT7y6.html": {
+      "name": "王者荣耀世界S2创作激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/jk5Dmf0Bof45tOCe.html": {
+      "name": "UP！小剧场 金电视奖",
+      "reward_type": "cash",
+      "reward_summary": "热点研究员：瓜分10000元；剧斯卡奖：瓜分15000元；瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/oNOiG7kj0Ka5iJFT.html": {
+      "name": "一个人开麦3.0——视频播客特别企划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ECOfPdPhByZ4QE9O.html": {
+      "name": "AI整活放映厅",
+      "reward_type": "cash",
+      "reward_summary": "瓜分3000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1279036682359799808?spm_id_from=333.1387.0.0": {
+      "name": "复联5叨叨小会",
+      "reward_type": "cash",
+      "reward_summary": "最佳解读/讨论/二创各评 10 条、单稿 1000 贝壳；最佳脑洞奖 10 条各 1000 贝壳；单稿≥1万/10万播放各瓜分 1 万元，周播放≥1000 瓜分 2000 贝壳。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/hkUyzTKZxhHAhrMP.html": {
+      "name": "和平精英雪战冬日创作激励活动",
+      "reward_type": "cash",
+      "reward_summary": "共 21 档奖励，单档奖池 1万–7万 元；代表档位：和平精英冰雪阿勒泰TOP奖 7万元、和平精英超体对抗TOP奖 5万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/gE1fkBu3V3g8dqn8.html": {
+      "name": "星布谷地创想星计划-公测赛道",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/congratsH5.html": {
+      "name": "「庆祝日常」时髦致辞会",
+      "reward_type": "cash",
+      "reward_summary": "庆祝日常时髦精：瓜分10000元（投稿量≥1，总播放量≥1000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/cA13i5qkt8uX5fWQ.html": {
+      "name": "乡村见闻录",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池仅显示活动名称「乡村见闻录」，未填写可提取的金额或奖品信息。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/HUDFqkaU5cNyQhJ3.html": {
+      "name": "云顶之弈S19创作者激励活动",
+      "reward_type": "cash",
+      "reward_summary": "共 15 档奖励，单档奖池 2500–1.4万 元；代表档位：赛道一：云顶作曲大师 1.4万元、乐团专属-第一名 1万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/vGaAuNR2UXoNumdj.html?auto_media_playback=1": {
+      "name": "好好吃饭看点好的",
+      "reward_type": "cash",
+      "reward_summary": "饭饭之交：瓜分25000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/NZHjltWEbjdfLzY5.html": {
+      "name": "无畏契约手游激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 12 档奖励，单档奖池 5000–4万 元；代表档位：手瓦新锐奖 4万元、手瓦攻略站TOP奖 3万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/tN7A2Vg28tn681wV.html": {
+      "name": "穿越火线竞决江城版本内容征稿",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/7cbJBwgLbBToSTFq.html": {
+      "name": "重返未来1999创作者激励计划-4.2版本",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/OwC1SlRw35axebZs.html": {
+      "name": "金铲铲S19棱彩音乐盛典",
+      "reward_type": "cash",
+      "reward_summary": "共 14 档奖励，单档奖池 5000–3万 元；代表档位：赛道一：我的原声大碟 3万元、赛道三：棱彩开荒 2万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/IptGk68rGmza129o.html": {
+      "name": "伊莫1.2版本激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/yVCSvy6XdeVnXFCa.html": {
+      "name": "万象棋S2创作激励",
+      "reward_type": "cash",
+      "reward_summary": "爆款瓜分奖-单稿≥5000：瓜分20000元（单稿播放量≥5000）；爆款瓜分奖-单稿≥10000：瓜分20000元（单稿播放量≥10000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/GMgReKBzDgFfBnIU.html": {
+      "name": "友情观察室征稿活动",
+      "reward_type": "cash",
+      "reward_summary": "共 5 档奖励，单档奖池 500–2000 元；代表档位：友情观察室TOP1 2000元、友情观察室TOP2 1000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1273856612501553176?spm_id_from=333.1387.0.0": {
+      "name": "影视叨叨talking大会",
+      "reward_type": "cash",
+      "reward_summary": "爆款周榜每周 12 篇各 300 元贝壳（共 9 周）；另设个人栏目奖与共创圆桌奖（金牌≤30、入围≤70，共用名额池，正文未列单项金额）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/T2nLnp9miZDBTW5J.html": {
+      "name": "《流放之路:降临》1.0正式版创作激励",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Qy6ZUkujpm5NzW1n.html": {
+      "name": "大众AI智行大赛",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1273859112146305026?spm_id_from=333.1387.0.0": {
+      "name": "寻找影视下饭王",
+      "reward_type": "mixed",
+      "reward_summary": "周周评优奖每周 12 条、每条 300 贝壳；100 个下饭合集各奖 1000 贝壳；另每周瓜分 2000 万流量池。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/GzYESG89ltD0rvj2.html": {
+      "name": "弧光猎人同频测试激励计划",
+      "reward_type": "cash",
+      "reward_summary": "共 6 档奖励，单档奖池 8000–4.2万 元；代表档位：优质内容奖 4.2万元、爆款榜 2.95万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/U1r2NYHhPK9NN2PO.html": {
+      "name": "无限暖暖创作激励活动",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Wnj3j6TGWKKs6bDD.html": {
+      "name": "无限暖暖创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/TGjiYcA2yBwTfQM2.html": {
+      "name": "白银之城公测创作激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/1Ry29aGeArfn0Etn.html": {
+      "name": "白银之城公测创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/qnEiKrBVjefS0MVR.html": {
+      "name": "原神7.3UP主激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/b0qGMc26FSP9eOAb.html": {
+      "name": "原神7.3版本动画二创稿件征集",
+      "reward_type": "cash",
+      "reward_summary": "瓜分76000元；原神7.3版本至冬二创稿件征集：瓜分21000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/NHva8iF0fj9xXTDq.html": {
+      "name": "少女前线2：追放三周年创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/RZZV4ixDQdtbPTBe.html": {
+      "name": "异环1.6版本创作激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元／瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://live.bilibili.com/blackboard/era/Auxxua16jNmBLa9w.html": {
+      "name": "2026珠海航展",
+      "reward_type": "cash",
+      "reward_summary": "珠海航展：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/dFR7NKoSrFcIxHIa.html": {
+      "name": "2026金知奖",
+      "reward_type": "cash",
+      "reward_summary": "脑洞全开奖：瓜分5000元；优质内容奖：瓜分3000元；新人特别赛道：瓜分2000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/KX2sxaHohoeJUBO5.html": {
+      "name": "2026音乐年度盘点",
+      "reward_type": "cash",
+      "reward_summary": "瓜分20000元（单稿件的分享数≥500）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/2233wakeup.html": {
+      "name": "2233冬日曲翻唱翻奏征稿",
+      "reward_type": "cash",
+      "reward_summary": "2233冬日曲翻唱翻奏进阶奖：瓜分5000元（单稿播放量≥5000）；2233冬日曲翻唱翻奏基础奖：瓜分5000元（单稿播放量≥100）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/pUBwW7P9WmxFApUV.html": {
+      "name": "AI全民制作人四期",
+      "reward_type": "cash",
+      "reward_summary": "AI全民制作人-周周精选奖：瓜分3000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/A31U95J6Xc9zqWGw.html": {
+      "name": "B站AI影视片场",
+      "reward_type": "cash",
+      "reward_summary": "瓜分100000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ZBTSKHPALI5VK1vR.html": {
+      "name": "Vsinger创作激励计划2026冬日之声",
+      "reward_type": "cash",
+      "reward_summary": "基础瓜分：瓜分5000元（单稿播放量≥1000，单稿点赞数≥50）；人气瓜分：瓜分5000元（单稿播放量≥500，单稿点赞数≥10000）；殿堂瓜分：瓜分5000元（单稿播放量≥5000，单稿点赞数≥100000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/3jNYzRcfz5ybz3SW.html?auto_media_playback=1": {
+      "name": "bilibili 未来天空大会",
+      "reward_type": "cash",
+      "reward_summary": "珠海航展：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/BqJDqcJ7DyUBZhAj.html": {
+      "name": "「薄肌」俱乐部",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/84be5tgLoaVbsI74.html": {
+      "name": "一起来看LIVE跨年季",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/40JJTjgO6y5mnVMQ.html": {
+      "name": "住在B站的人2.0：年度兴趣大赏",
+      "reward_type": "cash",
+      "reward_summary": "一起瓜分奖：瓜分5000元（投稿量≥3）；爆款播放奖：瓜分5000元（单稿播放量≥100000）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/activity-CIqbHnl2OI.html": {
+      "name": "年度好音乐现场大赏",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/8j325JG1XF5OG3cV.html": {
+      "name": "理财好奇指数征稿",
+      "reward_type": "cash",
+      "reward_summary": "页面奖池文案为「瓜分万元奖金」，未给出具体档位金额，需以页面规则为准。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/CeWWLxArpAYzuFAJ.html": {
+      "name": "观点2026",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/zZpvFiixovmoLgZn.html": {
+      "name": "闪闪发光的家庭日11.0",
+      "reward_type": "cash",
+      "reward_summary": "瓜分32500元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/lNsXsNevvCqKexWZ.html": {
+      "name": "魔发师请指教",
+      "reward_type": "cash",
+      "reward_summary": "万元瓜分奖：瓜分10000元（单稿7日内播放量≥5000）；金剪刀奖：单稿3000元（单稿7日内播放量≥100万）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/2026bilibili-fashion-season2.html": {
+      "name": "形象参谋计划",
+      "reward_type": "cash",
+      "reward_summary": "优质：每人500元贝壳金（综合播放、互动、内容质量等维度，评选TOP 10）；瓜分5000元（投稿量≥2，单稿播放量≥500）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/Xpnalu2pL69WzdMB.html": {
+      "name": "瓦哩师徒杯S4创作企划",
+      "reward_type": "cash",
+      "reward_summary": "共 8 档奖励，单档奖池 5000–2万 元；代表档位：长视频创作激励奖 2万元、全民师徒奖3.0 1万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/NIBounwmyRHhGz1C.html": {
+      "name": "索拉狂想剧场番剧季",
+      "reward_type": "cash",
+      "reward_summary": "投稿有奖：瓜分20000元；优秀番剧奖：瓜分66000元；番剧鉴赏官：瓜分10000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/RSDotGyLC8tLnuie.html": {
+      "name": "AI启蒙动画创作大赛5.0",
+      "reward_type": "cash",
+      "reward_summary": "瓜分52000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/HLpzhP5tvQFx2UY1.html": {
+      "name": "声生不息金曲企划·天涯共此时",
+      "reward_type": "cash",
+      "reward_summary": "共 6 档奖励，单档奖池 500–2000 元；代表档位：声生不息金曲企划·TOP1 2000元、声生不息金曲企划·TOP2 1000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/s3qNYXQ3uIRM1foX.html": {
+      "name": "2026商业财经哔门会",
+      "reward_type": "cash",
+      "reward_summary": "年度趋势观察家：瓜分8880元；AI点石成金创作奖：瓜分8880元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/aiarena.html?bsource=activity_aiarena_ad_01": {
+      "name": "AI无限竞技场",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/J2dvzESiYaYLXwNr.html": {
+      "name": "蓝色星原旅谣二创",
+      "reward_type": "cash",
+      "reward_summary": "共 7 档奖励，单档奖池 2万–5万 元；代表档位：来蓝原遇见美少女 5万元、高产瓜分奖 3万元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/1cwjEuNddeKxtSO9.html": {
+      "name": "哔看新书！",
+      "reward_type": "cash",
+      "reward_summary": "哔看推荐官：瓜分600元；人气安利奖：瓜分400元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/yTnTgjdzuo4vgasX.html": {
+      "name": "年度哔哔法庭",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/hrMxnPP4Qb3eWgJb.html?auto_media_playback=1": {
+      "name": "冬日户外冒险季",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ismeNwF52BJ6wGZv.html": {
+      "name": "荣耀影像创作者计划",
+      "reward_type": "cash",
+      "reward_summary": "话题TOP奖：瓜分5000元；话题参与奖：瓜分4000元（单稿播放量≥1000，起始粉丝量）。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/1KIdT6xSVloTql6j.html": {
+      "name": "实拍影像大赛",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/eGer8UVYjstylmXX.html": {
+      "name": "AI春晚2027有奖征稿",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/JnN5W9nA30U3f3XV.html": {
+      "name": "UP主IP企划-征稿",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/gdikMRkwfgBSen49.html": {
+      "name": "bilibili次元干杯-宅舞城市快闪计划2.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ZcXjdSbZEofRT9fw.html?auto_media_playback=1": {
+      "name": "世界新想象UP计划",
+      "reward_type": "cash",
+      "reward_summary": "创造瓜分奖：瓜分20000元（投稿量＞5，总播放量＞10000，单稿播放量＞100）；神奇硬件作品奖：瓜分50000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/baSJAdEpmoZLiESo.html": {
+      "name": "冬日出发灵感簿",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/g9dm7k1laatITO11.html": {
+      "name": "冬眠夜务所",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖励文案为「投稿赢奖励」，未公开具体金额或档位，需以页面规则为准。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/bxjkwinter2026H5.html": {
+      "name": "哔需健康·冬日充能季",
+      "reward_type": "cash",
+      "reward_summary": "优质稿件奖：瓜分2500元；健康达人奖：瓜分3000元；健康新星奖：瓜分2500元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/GQWqtXUw3oWgd0dV.html": {
+      "name": "时代情绪图鉴",
+      "reward_type": "cash",
+      "reward_summary": "一针见血奖：瓜分10000元；稳步上分奖：瓜分5000元；新锐洞察奖：瓜分3000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/opus/1277142477247086600?spm_id_from=333.1387.0.0": {
+      "name": "美食日常随手拍3.0",
+      "reward_type": "cash",
+      "reward_summary": "新人投稿瓜分 2000 贝壳金；阶梯投稿 3/6/8 条瓜分 500/1500/2000 元（可叠加）；高播 TOP4 各 500 元，特别赛道再瓜分 2000 元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/ixadT7Z2BilHdP3E.html": {
+      "name": "打工人嘴替短剧大赛",
+      "reward_type": "cash",
+      "reward_summary": "AI赛道：瓜分1000元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/DzngK9M0nSJPwxhu.html": {
+      "name": "喜人奇妙夜二创企划",
+      "reward_type": "cash",
+      "reward_summary": "瓜分5000元；登封造喜：瓜分3200元。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/language02.html": {
+      "name": "今天当个语言家 2.0",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/N5GAqrUnSdiLXLLm.html": {
+      "name": "B站好片有奖种草",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/e3413432vQmi7nhORy.html": {
+      "name": "我家有点东西",
+      "reward_type": "unknown",
+      "reward_summary": "活动页当前返回 404，可能已下线或链接变更；需从官方活动列表重新确认入口。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/OO0NJTgtcp9S0gDV.html": {
+      "name": "碧蓝航线9周年生日快乐",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/TVcoiPOAClYj9CLj.html": {
+      "name": "bilibili深潜计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/bnM3QPihetTi2wj8.html": {
+      "name": "我拍我热爱话题征稿",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/dPixAU5V79DDaMIX.html": {
+      "name": "AI创造公开赛S2",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池仅配置了标语「build in bilibili」，未填写可提取的金额或奖品信息。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/activity-iax2i4BkkP.html": {
+      "name": "哔哩哔哩快乐奖学金页面",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/VdeI1uCihMICAlxI.html": {
+      "name": "闪耀吧噜咪创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/bilibilimovie-blindbox-web.html": {
+      "name": "今日电影盲盒",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/bJWVOX7IKagv4IbS.html": {
+      "name": "bilibili胶囊计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/pmTsLMHng1NoHWOf.html": {
+      "name": "三谋×游戏区创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/7WwY1TICHfz7fe97.html": {
+      "name": "三谋×时尚区创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/7RiXoqFnQu4b27Bb.html": {
+      "name": "三谋×知识区创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/am59IkSCjRf8c4YJ.html": {
+      "name": "三谋×鬼畜区创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+      "verified_at": "2026-12-17"
+    },
+    "https://www.bilibili.com/blackboard/era/RC98R6141aBTdhhi.html": {
+      "name": "三谋周年庆创作者激励计划",
+      "reward_type": "unknown",
+      "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
       "verified_at": "2026-12-17"
     }
   }
