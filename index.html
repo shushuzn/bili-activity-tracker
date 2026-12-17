@@ -854,7 +854,7 @@
       <label class="sort">排序
         <select id="sort">
           <option value="priority">优先级优先</option>
-          <option value="reward">收益信号优先</option>
+          <option value="reward">收益线索优先</option>
           <option value="deadline">截止时间最近</option>
         </select>
       </label>
@@ -879,7 +879,7 @@
     <aside class="notice">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
       <div>
-        <strong>合规边界：</strong>本页只整理公开信息，不采集账号登录态，不绕过风控，不做多账号、刷互动、自动抽奖或自动领奖。活动时间与规则可能调整，投稿前请以 B 站官方活动页为准。截止日期仅记日期，具体截止时刻以活动页为准。
+        <strong>合规边界：</strong>本页只整理公开信息，不采集账号登录态，不绕过风控，不做多账号、刷互动、自动抽奖或自动领奖。活动时间与规则可能调整，投稿前请以 B 站官方活动页为准。截止日期仅记日期，具体截止时刻以活动页为准。奖励线索仅根据官方接口返回的名称、标签和备注做关键词扫描，未逐个核对活动页正文，不代表实际奖励规则。
       </div>
     </aside>
   </main>
@@ -1196,16 +1196,16 @@ const state = { status: 'all', category: 'all', q: '', sort: 'priority', limit: 
     function rewardSignals(a) {
       const text = (a.name + ' ' + a.notes).replace(/\s+/g, ' ');
       const out = [];
-      if (/奖金|现金|瓜分|万元|万奖金|百万|激励金|稿费|稿酬|奖池/.test(text)) out.push(['money', '奖金/现金']);
-      if (/流量扶持|流量激励|流量/.test(text)) out.push(['flow', '流量扶持']);
-      if (/周边|礼物|礼包|装扮|道具|定制|星声/.test(text)) out.push(['other', '周边/道具']);
+      if (/奖金|现金|瓜分|万元|万奖金|百万|激励金|稿费|稿酬|奖池/.test(text)) out.push(['money', '奖金线索']);
+      if (/流量扶持|流量激励|流量/.test(text)) out.push(['flow', '流量线索']);
+      if (/周边|礼物|礼包|装扮|道具|定制|星声/.test(text)) out.push(['other', '周边线索']);
       return out;
     }
     function rewardScore(a) {
       return rewardSignals(a).reduce((sum, [kind]) => sum + (kind === 'money' ? 3 : 1), 0);
     }
     function rewardTags(a) {
-      return rewardSignals(a).map(([kind, label]) => `<span class="tag reward ${kind}" title="根据官方活动文案提取，具体奖励以活动页为准">${label}</span>`).join('');
+      return rewardSignals(a).map(([kind, label]) => `<span class="tag reward ${kind}" title="仅根据官方接口文案扫描，未核对活动页；具体奖励以活动页为准">${label}</span>`).join('');
     }
 
     function renderChips() {
