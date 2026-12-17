@@ -447,6 +447,20 @@
       color: var(--muted);
     }
     .empty strong { display: block; color: var(--ink); font-size: 17px; margin-bottom: 4px; }
+    .empty-reset {
+      margin-top: 14px;
+      min-height: 42px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    @media (hover: hover) {
+      .empty-reset:hover { border-color: var(--pink); color: #d94f7d; }
+    }
     .load-wrap {
       display: flex;
       justify-content: center;
@@ -513,12 +527,13 @@
       justify-content: center;
       box-shadow: 0 8px 22px rgba(24,25,28,.28);
       opacity: 0;
+      visibility: hidden;
       pointer-events: none;
       transform: translateY(10px);
-      transition: opacity .2s ease, transform .2s ease;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
     }
     .to-top svg { width: 20px; height: 20px; }
-    .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+    .to-top.show { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
 
     @media (hover: hover) {
       .go:hover { background: #e95c86; transform: translateX(2px); }
@@ -971,7 +986,21 @@
       });
     }
 
+    function syncChipStates() {
+      document.querySelectorAll('.chip').forEach(btn => {
+        const on = btn.dataset.status === state.status;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      document.querySelectorAll('.cat-chip').forEach(btn => {
+        const on = btn.dataset.cat === state.category;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
     function render() {
+      syncChipStates();
       document.getElementById('today').textContent = todayStr() + ' 星期' + '日一二三四五六'[new Date().getDay()];
       const enriched = activities.map(a => ({...a, st: statusOf(a), left: daysBetween(todayStr(), a.end_date)}));
       const stats = {
@@ -1000,9 +1029,11 @@
 
       const grid = document.getElementById('grid');
       const loadMore = document.getElementById('loadMore');
+      const loadWrap = loadMore.parentElement;
       if (!items.length) {
-        grid.innerHTML = '<div class="empty"><strong>没有匹配的活动</strong>换个状态筛选或搜索词试试。</div>';
+        grid.innerHTML = '<div class="empty"><strong>没有匹配的活动</strong>换个状态筛选或搜索词试试。<br><button class="empty-reset" id="resetFilters" type="button">清除全部筛选</button></div>';
         loadMore.hidden = true;
+        loadWrap.style.display = 'none';
         return;
       }
       const visible = items.slice(0, state.limit);
@@ -1043,11 +1074,28 @@
       }).join('');
       if (items.length > visible.length) {
         loadMore.hidden = false;
+        loadWrap.style.display = 'flex';
         loadMore.textContent = `加载更多（已显示 ${visible.length} / ${items.length}）`;
       } else {
         loadMore.hidden = true;
+        loadWrap.style.display = 'none';
       }
     }
+
+    function resetFilters() {
+      state.status = 'all';
+      state.category = 'all';
+      state.q = '';
+      state.sort = 'priority';
+      state.limit = PAGE_SIZE;
+      document.getElementById('q').value = '';
+      document.getElementById('sort').value = 'priority';
+      render();
+    }
+
+    document.getElementById('grid').addEventListener('click', e => {
+      if (e.target.closest('#resetFilters')) resetFilters();
+    });
 
     document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.limit = PAGE_SIZE; render(); });
     document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.limit = PAGE_SIZE; render(); });
