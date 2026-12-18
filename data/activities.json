@@ -1,61 +1,5 @@
 [
   {
-    "name": "BLG冠军皮肤设计大赛",
-    "category": "游戏",
-    "end_date": "2026-12-18",
-    "url": "https://www.bilibili.com/blackboard/era/Q7Rl7b8YPfmvGawe.html",
-    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 英雄联盟 / 皮肤设计",
-    "reward_type": "cash",
-    "reward_summary": "原创手绘奖瓜分 12400 元；AI 创意奖瓜分 6500 元。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "track",
-    "aigc_note": "同场设 AI 创意奖，瓜分 6500 元；另有原创手绘赛道。"
-  },
-  {
-    "name": "我的魔法觉醒时刻",
-    "category": "影视",
-    "end_date": "2026-12-18",
-    "url": "https://www.bilibili.com/blackboard/era/Zo2HhU4G88mkfHyN.html",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：影视 / 综合 / 魔法秘境",
-    "reward_type": "cash",
-    "reward_summary": "高级魔法师：瓜分9000元；中级魔法师：瓜分12000元；初级魔法师：瓜分9000元。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
-    "name": "闪耀优俊少女创作者激励计划第八期",
-    "category": "游戏",
-    "end_date": "2026-12-18",
-    "url": "https://www.bilibili.com/blackboard/era/Va3agZ3itPMeTls1.html",
-    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：游戏 / 赛马娘",
-    "reward_type": "unknown",
-    "reward_summary": "活动页奖池仅配置了占位标签「闪耀优俊少女奖池」，未填写可提取的金额或奖品信息。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
-    "name": "宽适人生",
-    "category": "综合",
-    "end_date": "2026-12-19",
-    "url": "https://www.bilibili.com/blackboard/era/7BSzEfJjvNqYdsne.html",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：腾势N8",
-    "reward_type": "unknown",
-    "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
     "name": "雀魂时间到",
     "category": "游戏",
     "end_date": "2026-12-19",
@@ -794,6 +738,20 @@
     "reward_type": "mixed",
     "reward_summary": "总奖池万元贝壳金：宅家加更奖 1000 元；阶梯奖投稿 3/5/7 条分别瓜分 2000/3000/4000 元（可叠加），另瓜分千万流量。",
     "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "星期日Bonly启程二周年",
+    "category": "同人",
+    "end_date": "2026-12-31",
+    "url": "https://www.bilibili.com/blackboard/era/MOza9rYX05HjglfS.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "3",
+    "notes": "官方有奖活动标签：综合 / 星期日 / 星铁 / 同人",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
     "aigc_role": "",
     "aigc_note": ""
   },
@@ -1876,6 +1834,20 @@
     "aigc_note": "复联5平行宇宙赛道可结合 AI/鬼畜/动画二创，单稿≥1万/10万播放各瓜分 1 万元。"
   },
   {
+    "name": "天国拯救2创作者激励",
+    "category": "游戏",
+    "end_date": "2027-01-18",
+    "url": "https://www.bilibili.com/blackboard/era/9eErXMqilHEazUKx.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "阿B车友俱乐部交通安全专题征稿",
     "category": "科技",
     "end_date": "2027-01-18",
@@ -2464,6 +2436,20 @@
     "aigc_note": ""
   },
   {
+    "name": "哔哩哔哩冬日季",
+    "category": "综合",
+    "end_date": "2027-01-31",
+    "url": "https://www.bilibili.com/blackboard/era/l5nvAe8f4Ayz1FKu.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：冬日季 / 猫冬日记",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "年度好音乐现场大赏",
     "category": "音乐",
     "end_date": "2027-01-31",
@@ -2581,7 +2567,7 @@
     "end_date": "2027-02-02",
     "url": "https://www.bilibili.com/blackboard/era/NIBounwmyRHhGz1C.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "1",
+    "priority": "2",
     "notes": "官方有奖活动标签：综合 / 鸣潮 / 流量扶持 / 高额奖金",
     "reward_type": "cash",
     "reward_summary": "投稿有奖：瓜分20000元；优秀番剧奖：瓜分66000元；番剧鉴赏官：瓜分10000元。",
@@ -2856,6 +2842,20 @@
     "aigc_note": ""
   },
   {
+    "name": "视频播客出圈计划11.0——播客嘉年华",
+    "category": "综合",
+    "end_date": "2027-02-28",
+    "url": "https://www.bilibili.com/blackboard/era/h3KMhIPi5yZspu2q.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：综合 / 视频播客 / 播客 / 对谈",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "打工人嘴替短剧大赛",
     "category": "综合",
     "end_date": "2027-03-01",
@@ -2922,6 +2922,20 @@
     "reward_type": "unknown",
     "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
     "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "旅途正长",
+    "category": "游戏",
+    "end_date": "2027-03-31",
+    "url": "https://www.bilibili.com/blackboard/era/xX3KNjkaZhvwtCNa.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：综合 / 原神 / 全角色 / 抽奖",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
     "aigc_role": "",
     "aigc_note": ""
   },
