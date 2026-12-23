@@ -616,6 +616,20 @@
     "aigc_note": ""
   },
   {
+    "name": "时代透视局",
+    "category": "知识",
+    "end_date": "2026-12-31",
+    "url": "https://www.bilibili.com/blackboard/era/ye46d8ulZPVy3brJ.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "3",
+    "notes": "官方有奖活动标签：知识 / 热点 / 深度 / 时事",
+    "reward_type": "unknown",
+    "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
+    "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "星期日Bonly启程二周年",
     "category": "同人",
     "end_date": "2026-12-31",
@@ -989,20 +1003,6 @@
     "notes": "官方有奖活动标签：游戏",
     "reward_type": "cash",
     "reward_summary": "共 7 档奖励，单档奖池 5000–5万 元；代表档位：VCT转会期特殊激励奖 5万元、王牌决斗奖 1.5万元。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
-    "name": "时代透视局",
-    "category": "知识",
-    "end_date": "2027-01-01",
-    "url": "https://www.bilibili.com/blackboard/era/ye46d8ulZPVy3brJ.html",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：知识 / 热点 / 深度 / 时事",
-    "reward_type": "unknown",
-    "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
     "reward_verified_at": "2026-12-17",
     "aigc_role": "",
     "aigc_note": ""
@@ -1792,6 +1792,20 @@
     "aigc_note": ""
   },
   {
+    "name": "阴阳师倚梦飞行创作激励活动",
+    "category": "游戏",
+    "end_date": "2027-01-19",
+    "url": "https://www.bilibili.com/blackboard/era/ViVXVWqya89eQkjS.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 阴阳师",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "「庆祝日常」时髦致辞会",
     "category": "生活",
     "end_date": "2027-01-20",
@@ -1928,6 +1942,20 @@
     "reward_type": "cash",
     "reward_summary": "共 14 档奖励，单档奖池 5000–3万 元；代表档位：赛道一：我的原声大碟 3万元、赛道三：棱彩开荒 2万元。",
     "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "雨之城12月投稿激励活动",
+    "category": "动画",
+    "end_date": "2027-01-20",
+    "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=SVSu_fnBCIRJMfRxcv7KYQ&actId=4077548",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：动画",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
     "aigc_role": "",
     "aigc_note": ""
   },
@@ -2156,6 +2184,20 @@
     "aigc_note": ""
   },
   {
+    "name": "AI脑洞创作大赛2.0",
+    "category": "影视",
+    "end_date": "2027-01-27",
+    "url": "https://www.bilibili.com/blackboard/era/1GlNPyI33mJYiXRr.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：小剧场",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "异人之下游戏UP主激励计划",
     "category": "游戏",
     "end_date": "2027-01-27",
@@ -2366,6 +2408,20 @@
     "aigc_note": ""
   },
   {
+    "name": "崩坏星穹铁道4.8创作者激励计划",
+    "category": "游戏",
+    "end_date": "2027-01-31",
+    "url": "https://www.bilibili.com/blackboard/era/wMi0zfr1kppJm63Q.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "年度好音乐现场大赏",
     "category": "音乐",
     "end_date": "2027-01-31",
@@ -2376,6 +2432,20 @@
     "reward_type": "unknown",
     "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
     "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "极限战场鸣枪测试生态激励活动",
+    "category": "游戏",
+    "end_date": "2027-01-31",
+    "url": "https://www.bilibili.com/blackboard/era/F063qidWEfPfhLzs.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 极限战场",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
     "aigc_role": "",
     "aigc_note": ""
   },
