@@ -1,19 +1,5 @@
 [
   {
-    "name": "明日方舟双狼Bonly同人会",
-    "category": "同人",
-    "end_date": "2026-12-25",
-    "url": "https://www.bilibili.com/blackboard/era/bDX9JMoTTz0OX8hE.html",
-    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 双狼 / 明日方舟 / Bonly",
-    "reward_type": "unknown",
-    "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
     "name": "联通魔方 智能通信自助餐",
     "category": "综合",
     "end_date": "2026-12-27",
@@ -1960,6 +1946,20 @@
     "aigc_note": ""
   },
   {
+    "name": "逆水寒最美的相逢创作激励计划",
+    "category": "游戏",
+    "end_date": "2027-01-21",
+    "url": "https://www.bilibili.com/blackboard/era/yuu7trV2mnYgC0dH.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 逆水寒",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "万象棋S2创作激励",
     "category": "游戏",
     "end_date": "2027-01-23",
@@ -2016,6 +2016,20 @@
     "aigc_note": ""
   },
   {
+    "name": "长安幻想4周年创作者激励计划",
+    "category": "游戏",
+    "end_date": "2027-01-24",
+    "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=fr1tT0sBfnjgCnR5WEqz8A&actId=4077995",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "《流放之路:降临》1.0正式版创作激励",
     "category": "游戏",
     "end_date": "2027-01-25",
@@ -2037,6 +2051,20 @@
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
     "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "以JJ之名赴王者新赛季之约音乐二创活动",
+    "category": "音乐",
+    "end_date": "2027-01-25",
+    "url": "https://www.bilibili.com/blackboard/era/Mm8PryTEaBxagxMk.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：音乐",
     "reward_type": "",
     "reward_summary": "",
     "reward_verified_at": "",
@@ -2198,6 +2226,20 @@
     "aigc_note": ""
   },
   {
+    "name": "猫冬就喝歪马送酒",
+    "category": "综合",
+    "end_date": "2027-01-26",
+    "url": "https://www.bilibili.com/blackboard/era/bvnfulfNLNuE07ks.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：歪马送酒 / 冬日季",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "AI脑洞创作大赛2.0",
     "category": "影视",
     "end_date": "2027-01-27",
@@ -2205,6 +2247,20 @@
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
     "notes": "官方有奖活动标签：小剧场",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "LOL年度UP盛典",
+    "category": "游戏",
+    "end_date": "2027-01-27",
+    "url": "https://www.bilibili.com/blackboard/era/eVepP207kHDLKDg8.html?auto_media_playback=1",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 英雄联盟 / 年度评选 / UP评选",
     "reward_type": "",
     "reward_summary": "",
     "reward_verified_at": "",
@@ -2688,6 +2744,20 @@
     "aigc_note": ""
   },
   {
+    "name": "我的世界方块制片局企划（第3期）",
+    "category": "游戏",
+    "end_date": "2027-02-12",
+    "url": "https://www.bilibili.com/blackboard/era/LGWikj06qCVQaU6u.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：游戏 / 春节档 / 万元奖金",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "2026商业财经哔门会",
     "category": "知识",
     "end_date": "2027-02-15",
@@ -3115,6 +3185,20 @@
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
     "priority": "1",
     "notes": "官方有奖活动标签：家装房产 / 家电 / 家装 / 家居",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "2027KPL春季赛激励计划",
+    "category": "游戏",
+    "end_date": "2027-04-10",
+    "url": "https://www.bilibili.com/blackboard/era/KGeAb4mkvi1KMv1l.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：游戏 / KPL / 王者赛事 / 高额奖金",
     "reward_type": "",
     "reward_summary": "",
     "reward_verified_at": "",
