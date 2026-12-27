@@ -14,20 +14,6 @@
     "aigc_note": ""
   },
   {
-    "name": "神仙剪刀手13.0",
-    "category": "影视",
-    "end_date": "2026-12-28",
-    "url": "https://www.bilibili.com/opus/1261216197338202148",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：影视 / 影视剪辑 / 混剪 / 周周瓜分",
-    "reward_type": "cash",
-    "reward_summary": "周周评优奖单稿 300 贝壳（每周 12 条）；周播放≥5000 瓜分 3000 贝壳，周投稿 2/4/6/10 条分档再瓜分 1500/1000/1000/1000 贝壳。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
     "name": "联名2AIMV大赛",
     "category": "音乐",
     "end_date": "2026-12-28",
@@ -1391,7 +1377,7 @@
     "end_date": "2027-01-11",
     "url": "https://www.bilibili.com/blackboard/era/2026AnimeAnnualH5.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "2",
+    "priority": "3",
     "notes": "官方有奖活动标签：动画 / 年度盘点 / 综合",
     "reward_type": "unknown",
     "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
@@ -1405,7 +1391,7 @@
     "end_date": "2027-01-11",
     "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=qwDFf2sJ4Z46zndlIUHXHw&actId=4075409",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "2",
+    "priority": "3",
     "notes": "官方有奖活动标签：游戏",
     "reward_type": "unknown",
     "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
@@ -1419,7 +1405,7 @@
     "end_date": "2027-01-11",
     "url": "https://www.bilibili.com/blackboard/era/HkCL2f4ObRY6lCQn.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "2",
+    "priority": "3",
     "notes": "官方有奖活动标签：综合 / 主播 / 切片 / 二次元",
     "reward_type": "unknown",
     "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
@@ -1433,7 +1419,7 @@
     "end_date": "2027-01-11",
     "url": "https://www.bilibili.com/blackboard/era/LiDRKFXffN8qcDAY.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "2",
+    "priority": "3",
     "notes": "官方有奖活动标签：游戏",
     "reward_type": "unknown",
     "reward_summary": "活动页奖池配置仅显示「瓜分0元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
@@ -2660,20 +2646,6 @@
     "aigc_note": ""
   },
   {
-    "name": "2026COS年终总结",
-    "category": "综合",
-    "end_date": "2027-02-10",
-    "url": "https://www.bilibili.com/blackboard/era/B9O3my8v6clVYqoC.html",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "2",
-    "notes": "年度COS大赏",
-    "reward_type": "",
-    "reward_summary": "",
-    "reward_verified_at": "",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
     "name": "AI启蒙动画创作大赛5.0",
     "category": "生活",
     "end_date": "2027-02-10",
@@ -2688,7 +2660,7 @@
     "aigc_note": "AI 启蒙动画创作大赛，瓜分 5.2 万元。"
   },
   {
-    "name": "年度COS大赏",
+    "name": "COS年终总结",
     "category": "综合",
     "end_date": "2027-02-10",
     "url": "https://www.bilibili.com/blackboard/era/dvu85TKsZyTL2kzx.html",
