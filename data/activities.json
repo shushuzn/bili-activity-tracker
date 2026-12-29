@@ -1,19 +1,5 @@
 [
   {
-    "name": "舌尖真探事务所5.0：寻鲜季",
-    "category": "生活",
-    "end_date": "2026-12-29",
-    "url": "https://www.bilibili.com/opus/1238232633331154967",
-    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "3",
-    "notes": "官方有奖活动标签：综合 / 美食 / 探店 / 小城",
-    "reward_type": "mixed",
-    "reward_summary": "页面写明参与可瓜分贝壳金和千万专属流量，并有机会获得稿件助推；未公开具体奖金档位。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
     "name": "LoveLive15周年Bonly应援活动",
     "category": "同人",
     "end_date": "2026-12-30",
@@ -2366,6 +2352,20 @@
     "aigc_note": ""
   },
   {
+    "name": "《漫画群星：大集结》公测激励活动",
+    "category": "游戏",
+    "end_date": "2027-01-31",
+    "url": "https://www.bilibili.com/blackboard/era/4PgcrqIeSUA3FGHa.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "《虚环》「满月回」创作者激励计划",
     "category": "游戏",
     "end_date": "2027-01-31",
@@ -2485,6 +2485,20 @@
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "2",
     "notes": "官方有奖活动标签：游戏 / 极限战场",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
+    "name": "王者荣耀S46新赛季",
+    "category": "游戏",
+    "end_date": "2027-01-31",
+    "url": "https://www.bilibili.com/blackboard/era/XpRX91oudXaLP5yc.html",
+    "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 王者荣耀",
     "reward_type": "",
     "reward_summary": "",
     "reward_verified_at": "",
@@ -2728,6 +2742,20 @@
     "reward_verified_at": "",
     "aigc_role": "",
     "aigc_note": ""
+  },
+  {
+    "name": "商业财经哔门会-视频播客专属激励",
+    "category": "知识",
+    "end_date": "2027-02-15",
+    "url": "https://www.bilibili.com/blackboard/era/s3qNYXQ3uIRM1foX.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：知识 / 视频播客 / 商业财经",
+    "reward_type": "cash",
+    "reward_summary": "年度趋势观察家：瓜分8880元；AI点石成金创作奖：瓜分8880元。",
+    "reward_verified_at": "2026-12-17",
+    "aigc_role": "track",
+    "aigc_note": "设 AI 点石成金创作奖，瓜分 8880 元。"
   },
   {
     "name": "蓝色星原旅谣二创",
