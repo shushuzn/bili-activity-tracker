@@ -672,6 +672,20 @@
     "aigc_note": ""
   },
   {
+    "name": "王者荣耀世界S2创作激励",
+    "category": "游戏",
+    "end_date": "2027-01-16",
+    "url": "https://www.bilibili.com/blackboard/era/zcEN68HFswKIT7y6.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "3",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "unknown",
+    "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
+    "reward_verified_at": "2026-12-17",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "王者荣耀12月UP激励计划-科研",
     "category": "游戏",
     "end_date": "2027-01-15",
@@ -681,20 +695,6 @@
     "notes": "定向创作赛道；评选最低播放量需达标1万；数据统计至2027-01-15 23:59",
     "reward_type": "cash",
     "reward_summary": "共 6 档奖励，单档奖池 1万–1.5万 元；代表档位：单稿播放量≧10万 1.5万元、累计投稿≧5个,累计投稿天数≧5 1万元。",
-    "reward_verified_at": "2026-12-17",
-    "aigc_role": "",
-    "aigc_note": ""
-  },
-  {
-    "name": "王者荣耀世界S2创作激励",
-    "category": "游戏",
-    "end_date": "2027-01-16",
-    "url": "https://www.bilibili.com/blackboard/era/zcEN68HFswKIT7y6.html",
-    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
-    "priority": "2",
-    "notes": "官方有奖活动标签：游戏",
-    "reward_type": "unknown",
-    "reward_summary": "活动页奖池配置仅显示「瓜分1元」等占位金额，未公开具体奖池；需打开活动页核对实际规则。",
     "reward_verified_at": "2026-12-17",
     "aigc_role": "",
     "aigc_note": ""
@@ -1190,6 +1190,20 @@
     "aigc_note": ""
   },
   {
+    "name": "和平精英雪战冬日创作激励活动-1月",
+    "category": "游戏",
+    "end_date": "2027-01-25",
+    "url": "https://www.bilibili.com/blackboard/era/G1lJJERu9fhnmK31.html",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "2",
+    "notes": "官方有奖活动标签：游戏 / 和平精英 / 创作激励 / 流量扶持",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "大众AI智行大赛",
     "category": "科技",
     "end_date": "2027-01-25",
@@ -1358,7 +1372,7 @@
     "aigc_note": ""
   },
   {
-    "name": "LOL年度UP盛典",
+    "name": "B站英雄联盟年度庆典",
     "category": "游戏",
     "end_date": "2027-01-27",
     "url": "https://www.bilibili.com/blackboard/era/eVepP207kHDLKDg8.html?auto_media_playback=1",
@@ -2119,7 +2133,7 @@
     "end_date": "2027-02-16",
     "url": "https://www.bilibili.com/blackboard/era/bripENHzxu18vQnj.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "1",
+    "priority": "2",
     "notes": "官方有奖活动标签：知识 / 人文历史 / 征稿激励",
     "reward_type": "",
     "reward_summary": "",
@@ -2133,7 +2147,7 @@
     "end_date": "2027-02-16",
     "url": "https://www.bilibili.com/blackboard/era/1cwjEuNddeKxtSO9.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "1",
+    "priority": "2",
     "notes": "官方有奖活动标签：知识 / 读书 / 哔看新书",
     "reward_type": "cash",
     "reward_summary": "哔看推荐官：瓜分600元；人气安利奖：瓜分400元。",
@@ -2147,7 +2161,7 @@
     "end_date": "2027-02-16",
     "url": "https://www.bilibili.com/blackboard/era/yTnTgjdzuo4vgasX.html",
     "eligibility": "按官方活动页规则参与，具体条件与奖励以页面为准",
-    "priority": "1",
+    "priority": "2",
     "notes": "官方有奖活动标签：知识",
     "reward_type": "unknown",
     "reward_summary": "活动页未呈现可提取的文字奖励信息（可能为图片或动态规则），需打开活动页查看具体奖励。",
@@ -2380,6 +2394,20 @@
     "aigc_note": ""
   },
   {
+    "name": "植物大战僵尸2新春激励计划",
+    "category": "游戏",
+    "end_date": "2027-02-28",
+    "url": "https://cm.bilibili.com/adclue-template/pages/h5/activity-template?code=DvnSFdUoR7d5fvahMr37vg&actId=4078164",
+    "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
+    "priority": "1",
+    "notes": "官方有奖活动标签：游戏",
+    "reward_type": "",
+    "reward_summary": "",
+    "reward_verified_at": "",
+    "aigc_role": "",
+    "aigc_note": ""
+  },
+  {
     "name": "美食日常随手拍3.0",
     "category": "生活",
     "end_date": "2027-02-28",
@@ -2551,7 +2579,7 @@
     "name": "AI有知有奖征稿活动",
     "category": "知识",
     "end_date": "2027-03-31",
-    "url": "https://activity-template.bilibili.co/eva/page/editor/3ERAcwloghv4vq00",
+    "url": "https://www.bilibili.com/blackboard/era/MhFAC8VWOnIEc5VQ.html",
     "eligibility": "按官方活动页要求投稿原创作品，具体话题、分区与奖励规则以页面为准",
     "priority": "1",
     "notes": "官方有奖活动标签：知识 / AI / AI知识 / 科普",
